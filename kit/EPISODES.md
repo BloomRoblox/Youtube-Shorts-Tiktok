@@ -6,6 +6,7 @@
 | 2026-12-28 | shadow | Every morning your shadow goes to work | Shadows run their own city, and Mina's shadow is mayor because she never did anything | She wakes up flat: "Your turn." | https://www.youtube.com/watch?v=1UQABvTr3-E (uploaded by the owner) | PUBLIC |
 | 2026-12-28 | egg | Every family gets one egg, nobody knows what's inside | The eggs are baby moons hired to replace a sleepy moon; the family's potato takes the job | An egg arrives from the sun: "Hide the potatoes." | https://www.youtube.com/watch?v=w604XJ-o9iA (uploaded by the owner) | PUBLIC |
 | 2026-12-28 | yawn | Yawning is illegal; if you feel one coming, honk | The town is inside a zoo hippo named Gerald: pink sky = mouth, white mountains = teeth, minty snow = toothbrush foam | Gerald has the dentist. "Everybody. Act like teeth." Then Otis yawns again (loops to line one) | videos/yawn-illegal.mp4 | SENT |
+| 2026-12-28 | stairs | The stairs count everyone out loud, and always count one extra for Nia | A tiny frog in a bathrobe lives in her hair; the stairs count so nobody little gets missed | The stairs say "Nineteen": his cousins moved in | videos/stairs-count.mp4 | SENT |
 
 Status: READY (made, Windsor posts it next), PUBLIC, SENT (the owner uploads it by hand, never auto-publish), HOLD (needs the owner's yes).
 
@@ -24,3 +25,7 @@ Upload details for egg
 Upload details for yawn
 - Title: In this town, yawning is illegal… and I just let one out 🥱 #shorts #roblox
 - Description: Feel a yawn coming? Quick, honk! Nobody will say why, but the sky is pink and the snow tastes like mint. Did you yawn while watching? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for stairs
+- Title: In this town, the stairs count you… and they always count one extra 😳 #shorts #roblox
+- Description: She walks up alone. The stairs say two. Did you spot the clue in her hair before they told her? An original animated story made with AI. Not affiliated with Roblox.

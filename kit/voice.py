@@ -4,7 +4,7 @@ from pocketsphinx import Decoder
 from kokoro_onnx import Kokoro
 E='ep/'+sys.argv[1]+'/';J=json.load(open(E+'script.json'));k=Kokoro('k.onnx','voices.bin');SR=48000
 # name: (kokoro voice, speed, pitch factor, keep length?)
-V=dict(narrator=('am_liam',.76,1.56,0),deep=('am_onyx',.95,.8,1),mayor=('am_onyx',.98,.88,1),squeaky=('af_heart',1.,1.75,1),granny=('bf_emma',.95,1.12,1),kid=('af_bella',1.,1.4,1))
+V=dict(narrator=('am_liam',.76,1.56,0),deep=('am_onyx',.95,.8,1),mayor=('am_onyx',.98,.88,1),squeaky=('af_heart',1.,1.75,1),granny=('bf_emma',.95,1.12,1),kid=('af_bella',1.,1.4,1),stairs=('bf_isabella',.86,.9,1))
 for L in J['lines']:assert sum(L['cap'])==len(L['text'].split()),('caption groups do not match word count',L['id'],len(L['text'].split()))
 t=.05;out=[];meta=[]
 for L in J['lines']:

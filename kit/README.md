@@ -30,3 +30,6 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - No fast flashing lights (police lights, strobes): keep any light change slower than about once a second. The audience is children.
 - Hands, horns and megaphones easily hide faces: keep them at chest height. Sign text needs about 10% spare width.
 - New this time: pink mood (tuba waltz), faces tired / yawn / puff, sounds honk / bigyawn / cluck.
+- Added with stairs: moods rag (climbing piano) and creep (ticking clock), voice stairs, sounds sneeze / croak / creak / steps. In ep/stairs/shots.js the DY table slides the camera down per shot, which lifts a face above the caption without redoing the shot.
+- Hide a clue in plain sight from the first shots (Nia's hair clip is a lit window). It gives people a reason to rewatch and comment.
+- Keep warm point lights at least 6 units from hair and faces, or they burn to pink.

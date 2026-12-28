@@ -23,6 +23,7 @@ def pluck(m):t=T(.3);return (np.sin(2*np.pi*f(m)*t)+.4*np.sin(4*np.pi*f(m)*t))*n
 def bell(m):t=T(1.6);return (np.sin(2*np.pi*f(m)*t)+.5*np.sin(2*np.pi*2.76*f(m)*t)*np.exp(-t*3))*np.exp(-t*2.6)*np.minimum(1,t*300)
 def kick():t=T(.25);return np.sin(2*np.pi*(45*t+4.7*(1-np.exp(-t*28))))*np.exp(-t*14)
 hat=noise(.05,7000,14000,80);snap=noise(.12,1500,6000,35)
+clickk=[noise(.03,2500,6000,120),noise(.03,1500,4000,120)]
 key=S.get('key',int(r.integers(-3,4)));bpm=S.get('bpm',int(r.integers(104,122)))
 def score(m,a,z):
     q=60/bpm;b=np.zeros(n)
@@ -59,6 +60,24 @@ def score(m,a,z):
             x=mel[k%24]
             if x is not None:put(b,t,ep(72+key+x,q*.8,.012),.16)
             k+=1;t+=q
+    if m=='rag':    # stride piano that climbs like stairs
+        k=0;t=a;P=[0,0,9,9,2,2,7,7];mel=[0,None,4,7,None,9,7,None,12,None,11,9,None,7,4,None,2,5,None,9,7,None,5,4,2,None,4,7,12,None,None,None]
+        while t<z:
+            c=48+key+P[(k//4)%8];mi=P[(k//4)%8] in(9,2)
+            if k%4==0:put(b,t,ep(c-12-(12 if c>54 else 0),q*.5),.36);put(b,t,kick(),.18)
+            if k%4==2:[put(b,t,pluck(c+12-(12 if c>54 else 0)+x),.17) for x in(0,3 if mi else 4,7)];put(b,t,snap,.12)
+            x=mel[k%32]
+            if x is not None:put(b,t+q*.06*(k%2),pluck(72+key+x),.24);put(b,t+q*.06*(k%2),pluck(84+key+x),.07)
+            if k%2:put(b,t,hat,.05)
+            k+=1;t+=q/2
+    if m=='creep':  # ticking clock and tiptoe strings
+        k=0;t=a;mel=[0,None,3,None,6,None,5,None,0,None,3,8,7,None,None,None]
+        while t<z:
+            put(b,t,clickk[k%2],.22)
+            if k%4==0:put(b,t,ep(36+key-(k//16%2),q*2,.01),.4)
+            x=mel[k%16]
+            if x is not None:put(b,t,pluck(60+key+x),.3)
+            k+=1;t+=q/2
     if m=='gold':return score('day',a,z)
     if m=='teal':   # cool walking bass, finger snaps, vibraphone
         k=0;t=a;w=[0,3,5,6,7,6,5,3,0,3,7,10,8,7,5,2];q=60/(bpm*1.05)
@@ -90,7 +109,7 @@ def pop(p=500):t=T(.09);return np.sin(2*np.pi*(p*t+p*4*t*t))*np.exp(-t*30)
 def ding():t=T(.8);return sum(np.sin(2*np.pi*q*t)*np.exp(-t*w) for q,w in((1568,6),(2093,5),(4186,10)))/3
 def wh(d):x=noise(d,500,4500);return x*np.sin(np.pi*np.linspace(0,1,len(x)))**2
 def riser(d):t=T(d);return (slide(110,620,d)*.4+noise(d,400,5000)*.5)*(t/d)**2
-FX=dict(honk=lambda:cat([np.tanh(3*np.sin(2*np.pi*np.cumsum(233*(1-.12*T(.2)/.2))/SR+1.5*np.sin(2*np.pi*233*T(.2))))*np.hanning(int(.2*SR))**.4*.6]*2,.24),bigyawn=lambda:(slide(150,58,2.0)+.5*slide(302,116,2.0)+noise(2.0,150,900)*.5)*np.hanning(int(2.0*SR)),cluck=lambda:cat([slide(700,420,.07),slide(700,420,.07),slide(600,1100,.16)],.13,.7),meow=lambda:np.sin(2*np.pi*np.cumsum(520+260*np.sin(np.pi*np.linspace(0,1,int(.5*SR))))/SR)*np.hanning(int(.5*SR))*.7,bark=lambda:cat([np.tanh(4*slide(420,190,.11))*.7]*2,.2),bonk=lambda:np.concatenate([kick()*1.3])+np.pad(pop(260),(0,int(.25*SR)-int(.09*SR))),yawn=lambda:slide(330,150,1.1)*np.hanning(int(1.1*SR)),pages=lambda:cat([noise(.09,1200,6000,18)]*3,.13),shimmer=lambda:cat([bell(84+x)*.4 for x in(0,4,7,11,14,16)],.08),crack=lambda:cat([noise(.04,900,6000,60)*1.5 for _ in range(4)],.06),slide_up=lambda:slide(220,900,.45),slide_down=lambda:slide(900,180,.5),coins=lambda:sum(np.pad(clink(r.uniform(2600,5200)),(int(o*SR),SR*2-int(o*SR)))[:SR*2] for o in r.uniform(0,1,36))*.16,
+FX=dict(sneeze=lambda:np.concatenate([slide(420,900,.28)*.25,noise(.3,900,7000,11)*1.6+slide(1300,500,.3)*.4]),croak=lambda:cat([np.tanh(3*slide(150,210,.13)*(1+np.sin(2*np.pi*48*T(.13))))*.6]*2,.19),creak=lambda:np.tanh(4*slide(260,390,.45)*(.5+.5*np.sign(np.sin(2*np.pi*31*T(.45)))))*np.hanning(int(.45*SR))*.4,steps=lambda:cat([pop(300+70*i)+np.pad(kick()*.5,(0,0))[:int(.09*SR)] for i in range(4)],.2),honk=lambda:cat([np.tanh(3*np.sin(2*np.pi*np.cumsum(233*(1-.12*T(.2)/.2))/SR+1.5*np.sin(2*np.pi*233*T(.2))))*np.hanning(int(.2*SR))**.4*.6]*2,.24),bigyawn=lambda:(slide(150,58,2.0)+.5*slide(302,116,2.0)+noise(2.0,150,900)*.5)*np.hanning(int(2.0*SR)),cluck=lambda:cat([slide(700,420,.07),slide(700,420,.07),slide(600,1100,.16)],.13,.7),meow=lambda:np.sin(2*np.pi*np.cumsum(520+260*np.sin(np.pi*np.linspace(0,1,int(.5*SR))))/SR)*np.hanning(int(.5*SR))*.7,bark=lambda:cat([np.tanh(4*slide(420,190,.11))*.7]*2,.2),bonk=lambda:np.concatenate([kick()*1.3])+np.pad(pop(260),(0,int(.25*SR)-int(.09*SR))),yawn=lambda:slide(330,150,1.1)*np.hanning(int(1.1*SR)),pages=lambda:cat([noise(.09,1200,6000,18)]*3,.13),shimmer=lambda:cat([bell(84+x)*.4 for x in(0,4,7,11,14,16)],.08),crack=lambda:cat([noise(.04,900,6000,60)*1.5 for _ in range(4)],.06),slide_up=lambda:slide(220,900,.45),slide_down=lambda:slide(900,180,.5),coins=lambda:sum(np.pad(clink(r.uniform(2600,5200)),(int(o*SR),SR*2-int(o*SR)))[:SR*2] for o in r.uniform(0,1,36))*.16,
  flutter=lambda:cat([noise(.06,1500,7000,30) for _ in range(12)],.05,.6),pops=lambda:cat([pop(550+(i%2)*250) for i in range(6)],.17,.6),boom=boom,thud=lambda:kick()*1.2,whoosh_long=lambda:wh(1.1),
  pop=pop,clink=lambda:clink(2300),boing=boing,boing_hi=lambda:boing(260,.4),wind=lambda:noise(1.6,200,900)*np.hanning(int(1.6*SR)),yank=lambda:np.concatenate([kick()*.8+noise(.25,300,3000,14)*.5,slide(260,1500,.4)*.45]),
  crickets=lambda:cat([np.sin(2*np.pi*4300*T(.03))*np.hanning(1440) for _ in range(6)],.075,.3),tiptoe=lambda:cat([pluck(60+x)*.7 for x in(0,1,3,1,4,3)],.17),ding=ding,riser=lambda:riser(.62),riser_short=lambda:riser(.7),
