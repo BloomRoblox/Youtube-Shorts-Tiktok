@@ -1,0 +1,541 @@
+{
+ "title": "In this town, your shadow has a job… and mine quit being mine 😳 #shorts #roblox #inthistown",
+ "key": -2,
+ "bpm": 112,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, every morning, your shadow goes to work.",
+   "cap": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "gap": 0.08
+  },
+  {
+   "id": "dad",
+   "text": "My dad's shadow is a lawyer.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.05
+  },
+  {
+   "id": "bake",
+   "text": "The baker's shadow drives a bus.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.05
+  },
+  {
+   "id": "dog",
+   "text": "Even my dog's shadow has a job. He's in sales.",
+   "cap": [
+    4,
+    3,
+    1,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "home",
+   "text": "And at six o'clock, they all come home.",
+   "cap": [
+    4,
+    2,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "mine",
+   "text": "Except mine. Mine never came back.",
+   "cap": [
+    2,
+    2,
+    2
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "prob",
+   "text": "And with no shadow, the world forgets you're there.",
+   "cap": [
+    4,
+    2,
+    1,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "door",
+   "text": "Doors won't open.",
+   "cap": [
+    3
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "cat",
+   "text": "My own cat sat on me.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "note",
+   "text": "Then I found a note. It said, sorry, big meeting.",
+   "cap": [
+    3,
+    2,
+    2,
+    1,
+    2
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "foll",
+   "text": "So the next day, I followed my dad's shadow to a wall.",
+   "cap": [
+    4,
+    2,
+    3,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "open",
+   "text": "And it opened.",
+   "cap": [
+    3
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "city",
+   "text": "Behind it was a whole city, made of shadows.",
+   "cap": [
+    4,
+    2,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "boss",
+   "text": "And sitting at the very top, was mine.",
+   "cap": [
+    3,
+    3,
+    2
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "why",
+   "text": "I asked why it left. It said, you never do anything.",
+   "cap": [
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "couch",
+   "text": "You sat on a couch for nine years. My legs fell asleep.",
+   "cap": [
+    5,
+    3,
+    2,
+    2
+   ],
+   "gap": 0.25,
+   "voice": "deep",
+   "color": "#5ffff0"
+  },
+  {
+   "id": "deal",
+   "text": "So we made a deal. One new thing, every day.",
+   "cap": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "mon",
+   "text": "Monday, we danced. Tuesday, we built a robot.",
+   "cap": [
+    1,
+    2,
+    1,
+    2,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "best",
+   "text": "It was the best week of my life.",
+   "cap": [
+    4,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "woke",
+   "text": "Then this morning, I woke up flat.",
+   "cap": [
+    3,
+    3,
+    1
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "turn",
+   "text": "Your turn.",
+   "cap": [
+    2
+   ],
+   "gap": 1.0,
+   "voice": "deep",
+   "color": "#5ffff0"
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "gold"
+  ],
+  [
+   "mine",
+   2,
+   "teal"
+  ],
+  [
+   "prob",
+   0,
+   "day"
+  ],
+  [
+   "note",
+   0,
+   "gold"
+  ],
+  [
+   "open",
+   0,
+   "teal"
+  ],
+  [
+   "deal",
+   0,
+   "day"
+  ],
+  [
+   "woke",
+   0,
+   "gold"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   5,
+   0,
+   "pop",
+   0.6
+  ],
+  [
+   "rule",
+   8,
+   0,
+   "tiptoe",
+   0.6
+  ],
+  [
+   "dad",
+   0,
+   0,
+   "thud",
+   0.6
+  ],
+  [
+   "dad",
+   5,
+   0,
+   "knock",
+   0.5
+  ],
+  [
+   "bake",
+   2,
+   0,
+   "whoosh_long",
+   0.4
+  ],
+  [
+   "bake",
+   5,
+   0,
+   "boing",
+   0.4
+  ],
+  [
+   "dog",
+   0,
+   0,
+   "bark",
+   0.4
+  ],
+  [
+   "dog",
+   7,
+   0,
+   "ding",
+   0.7
+  ],
+  [
+   "home",
+   0,
+   0,
+   "tiptoe",
+   0.6
+  ],
+  [
+   "mine",
+   2,
+   0,
+   "wind",
+   0.6
+  ],
+  [
+   "mine",
+   5,
+   0.4,
+   "crickets",
+   0.6
+  ],
+  [
+   "prob",
+   0,
+   0,
+   "slide_down",
+   0.3
+  ],
+  [
+   "door",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "door",
+   2,
+   0.05,
+   "bonk",
+   1
+  ],
+  [
+   "cat",
+   2,
+   0,
+   "meow",
+   0.7
+  ],
+  [
+   "cat",
+   3,
+   0.2,
+   "thud",
+   0.9
+  ],
+  [
+   "note",
+   0,
+   0,
+   "pages",
+   0.7
+  ],
+  [
+   "note",
+   7,
+   0,
+   "laugh",
+   0.3
+  ],
+  [
+   "foll",
+   0,
+   0,
+   "tiptoe",
+   0.7
+  ],
+  [
+   "foll",
+   9,
+   0.2,
+   "boing",
+   0.5
+  ],
+  [
+   "open",
+   0,
+   0,
+   "shimmer",
+   0.8
+  ],
+  [
+   "open",
+   2,
+   0,
+   "riser_short",
+   0.6
+  ],
+  [
+   "city",
+   0,
+   0,
+   "boom",
+   0.8
+  ],
+  [
+   "boss",
+   0,
+   0,
+   "riser",
+   0.6
+  ],
+  [
+   "boss",
+   6,
+   0,
+   "boom",
+   0.9
+  ],
+  [
+   "why",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "couch",
+   0,
+   0,
+   "tape",
+   0.5
+  ],
+  [
+   "couch",
+   9,
+   0,
+   "boing",
+   0.5
+  ],
+  [
+   "deal",
+   0,
+   0,
+   "ding",
+   0.6
+  ],
+  [
+   "mon",
+   0,
+   0,
+   "pops",
+   0.6
+  ],
+  [
+   "mon",
+   3,
+   0,
+   "glitch",
+   0.5
+  ],
+  [
+   "best",
+   0,
+   0,
+   "shimmer",
+   0.6
+  ],
+  [
+   "woke",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "woke",
+   6,
+   0.1,
+   "slide_down",
+   0.5
+  ],
+  [
+   "turn",
+   0,
+   -0.15,
+   "boom",
+   0.9
+  ],
+  [
+   "turn",
+   1,
+   0.5,
+   "laugh",
+   0.6
+  ]
+ ],
+ "mute": [
+  [
+   "mine",
+   4,
+   0.35,
+   "prob",
+   0,
+   0
+  ],
+  [
+   "door",
+   2,
+   0.05,
+   "cat",
+   0,
+   0
+  ],
+  [
+   "woke",
+   6,
+   0.1,
+   "turn",
+   0,
+   -0.15
+  ]
+ ]
+}

@@ -18,13 +18,15 @@ Write 5 hooks and 5 titles for each episode, score them for clear / strange / pe
 - Description: one line that teases the question, one line asking viewers something, then the AI and not-affiliated line. New wording each time.
 
 ## Original idea bank (take one, mark it used, add two new ones)
-- [ ] **Shadows quit.** Everyone's shadow leaves for work at 9 a.m. Mine never came home. Reveal: the shadows built their own town underground, and mine is mayor. End: my shadow asks for ME back.
+- [x] USED **Shadows quit.** Everyone's shadow leaves for work at 9 a.m. Mine never came home. Reveal: the shadows built their own town underground, and mine is mayor. End: my shadow asks for ME back.
 - [ ] **Borrowed voices.** You swap voices with the first person you talk to each day. I bumped into a goat. Reveal: one voice has gone round for 100 years, looking for its owner. End: the baby says it in an old man's voice.
 - [ ] **Doors choose.** Every door opens somewhere different, except mine, always a broom closet. Reveal: the closet is where all the doors are controlled. End: someone knocks from inside the wall.
 - [ ] **Weather moods.** The sky copies the mood of the grumpiest person. It has rained for 11 years. Reveal: a tiny lonely cloud lives in a man's hat. End: the cloud follows me home.
 - [ ] **Homework fights back.** Unfinished homework comes alive at midnight. I have six years of it. Reveal: it only wants to be read. End: the math book has a question about me.
 - [ ] **Lost things.** Lost socks, keys and teeth march out of town once a year. This year they came back. Reveal: they were hiding from a giant, very tidy vacuum. End: I'm on its list.
 - [ ] **Left-handed Tuesday.** On Tuesdays everything runs backwards and everyone acts normal. I'm the only one who notices. Reveal: the town is a wind-up toy. End: a huge hand reaches for the key.
-- [ ] **The quiet pet.** Every family gets an egg nobody may open. Mine is snoring. Reveal: the eggs are baby moons, and the old moon is retiring. End: mine hatches in the daytime.
+- [x] USED **The quiet pet.** Every family gets an egg nobody may open. Mine is snoring. Reveal: the eggs are baby moons, and the old moon is retiring. End: mine hatches in the daytime.
 - [ ] **Names wear out.** Say a name too often and it fades. Mine is nearly gone. Reveal: a librarian keeps faded names as fireflies. End: my dog says my name.
 - [ ] **Statue shift.** The statues swap places with one person each night. Everybody blames pigeons. Reveal: the statues are on holiday, and the pigeons run the desk. End: a pigeon hands me a schedule.
+- [ ] **Echo mail.** Whatever you shout comes back a day later with an answer. Mine has started asking questions first. Reveal: a shy giant lives in the canyon and has practised talking for years. End: it asks to borrow a really big cup of sugar.
+- [ ] **Stairs count you.** Every staircase counts you out loud. Ours always counts one extra. Reveal: a tiny landlord rides on everyone's shoulder. End: he hands me 11 years of rent bills, in crumbs.

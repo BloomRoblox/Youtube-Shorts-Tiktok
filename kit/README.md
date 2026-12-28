@@ -20,3 +20,10 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - Every episode must differ clearly: new rule, new hero look, new places and props, new ending, new key and tempo. YouTube does not pay channels whose videos look made from one template.
 - Honest titles: they must match what happens. Max 3 hashtags.
 - Do not copy another creator's story, characters or script. Trends are for topics and pacing.
+
+## Lessons learned
+- Two round hair puffs or round ears on a dark silhouette look like a famous cartoon mouse. Check every silhouette for look-alikes of known characters.
+- With the camera 15 units away and fov 50, only about x = -3.9 to 3.9 is visible. Put side characters at x within 3.2 and a little behind the main thing.
+- Captions sit about 69% down the frame. Keep faces, signs and the joke above that.
+- Never move things by adding a little each frame. Use t, or test frames and halves of the film will not match.
+- Extra moods: teal, dream, gold. Extra cast: ink() living shadows, cat(), dog(). Dark characters need a bright background.

@@ -1,0 +1,518 @@
+{
+ "title": "In this town, every family hatches an egg… ours was a potato 🥔 #shorts #roblox #inthistown",
+ "key": 3,
+ "bpm": 106,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, every family gets one egg.",
+   "cap": [
+    3,
+    2,
+    3
+   ],
+   "gap": 0.08
+  },
+  {
+   "id": "what",
+   "text": "And nobody knows what's inside.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "care",
+   "text": "You keep it warm. You keep it quiet.",
+   "cap": [
+    4,
+    4
+   ],
+   "gap": 0.08
+  },
+  {
+   "id": "crib",
+   "text": "The neighbors bought theirs a crib.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.05
+  },
+  {
+   "id": "gym",
+   "text": "The gym teacher does squats with his.",
+   "cap": [
+    3,
+    2,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "gramp",
+   "text": "But my grandpa lost ours, in nineteen eighty-two.",
+   "cap": [
+    3,
+    2,
+    1,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "pot",
+   "text": "So we've been raising a potato.",
+   "cap": [
+    3,
+    1,
+    2
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "glow",
+   "text": "Then last night, every egg in town started to glow.",
+   "cap": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "too",
+   "text": "And so did the potato.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "float",
+   "text": "They floated up, one by one.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.05
+  },
+  {
+   "id": "held",
+   "text": "And I forgot to let go.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "sky",
+   "text": "Above the clouds, I saw who was calling them.",
+   "cap": [
+    3,
+    3,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "moon",
+   "text": "It was the moon. And she was yawning.",
+   "cap": [
+    4,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "tired",
+   "text": "She'd been awake for four billion years.",
+   "cap": [
+    3,
+    2,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "baby",
+   "text": "The eggs were baby moons. One of them had to take her job.",
+   "cap": [
+    3,
+    2,
+    3,
+    2,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "hatch",
+   "text": "They all hatched. And they were all scared of the dark.",
+   "cap": [
+    3,
+    4,
+    1,
+    3
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "eye",
+   "text": "Then the potato, opened one eye.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "got",
+   "text": "I got this.",
+   "cap": [
+    3
+   ],
+   "gap": 0.45,
+   "voice": "deep",
+   "color": "#ffe88a"
+  },
+  {
+   "id": "lump",
+   "text": "So if the moon looks lumpy tonight, now you know why.",
+   "cap": [
+    4,
+    3,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "sun",
+   "text": "But this morning, we got another egg. From the sun.",
+   "cap": [
+    3,
+    2,
+    2,
+    3
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "oh",
+   "text": "Grandpa. Hide the potatoes.",
+   "cap": [
+    1,
+    3
+   ],
+   "gap": 0.9
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "day"
+  ],
+  [
+   "glow",
+   0,
+   "night"
+  ],
+  [
+   "sky",
+   0,
+   "dream"
+  ],
+  [
+   "sun",
+   0,
+   "gold"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   7,
+   0,
+   "pop",
+   0.7
+  ],
+  [
+   "what",
+   4,
+   0,
+   "boing",
+   0.4
+  ],
+  [
+   "care",
+   0,
+   0,
+   "pops",
+   0.4
+  ],
+  [
+   "care",
+   7,
+   0,
+   "pop",
+   0.3
+  ],
+  [
+   "crib",
+   5,
+   0,
+   "ding",
+   0.4
+  ],
+  [
+   "gym",
+   3,
+   0,
+   "boing",
+   0.6
+  ],
+  [
+   "gym",
+   5,
+   0.1,
+   "boing_hi",
+   0.5
+  ],
+  [
+   "gramp",
+   0,
+   0,
+   "tape",
+   0.5
+  ],
+  [
+   "gramp",
+   3,
+   0,
+   "slide_down",
+   0.35
+  ],
+  [
+   "pot",
+   5,
+   0,
+   "thud",
+   0.8
+  ],
+  [
+   "pot",
+   5,
+   0.25,
+   "crickets",
+   0.6
+  ],
+  [
+   "glow",
+   0,
+   0,
+   "wind",
+   0.4
+  ],
+  [
+   "glow",
+   8,
+   0,
+   "shimmer",
+   0.9
+  ],
+  [
+   "too",
+   4,
+   0,
+   "ding",
+   0.8
+  ],
+  [
+   "float",
+   0,
+   0,
+   "slide_up",
+   0.35
+  ],
+  [
+   "float",
+   3,
+   0,
+   "shimmer",
+   0.6
+  ],
+  [
+   "held",
+   2,
+   0,
+   "pop",
+   0.5
+  ],
+  [
+   "held",
+   5,
+   0.1,
+   "slide_up",
+   0.45
+  ],
+  [
+   "sky",
+   0,
+   0,
+   "whoosh_long",
+   0.6
+  ],
+  [
+   "moon",
+   0,
+   0,
+   "boom",
+   0.8
+  ],
+  [
+   "moon",
+   6,
+   0,
+   "yawn",
+   1
+  ],
+  [
+   "tired",
+   0,
+   0,
+   "tiptoe",
+   0.3
+  ],
+  [
+   "baby",
+   0,
+   0,
+   "shimmer",
+   0.7
+  ],
+  [
+   "hatch",
+   0,
+   0,
+   "crack",
+   1
+  ],
+  [
+   "hatch",
+   3,
+   0,
+   "pops",
+   0.7
+  ],
+  [
+   "hatch",
+   7,
+   0.1,
+   "pops",
+   0.5
+  ],
+  [
+   "eye",
+   0,
+   0,
+   "riser",
+   0.5
+  ],
+  [
+   "eye",
+   4,
+   0.1,
+   "boing",
+   0.6
+  ],
+  [
+   "got",
+   0,
+   -0.2,
+   "boom",
+   0.9
+  ],
+  [
+   "lump",
+   0,
+   0,
+   "ding",
+   0.6
+  ],
+  [
+   "lump",
+   9,
+   0.1,
+   "boing",
+   0.4
+  ],
+  [
+   "sun",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "sun",
+   7,
+   0,
+   "boom",
+   0.6
+  ],
+  [
+   "sun",
+   9,
+   0,
+   "sting",
+   0.5
+  ],
+  [
+   "oh",
+   0,
+   0,
+   "thud",
+   0.5
+  ],
+  [
+   "oh",
+   3,
+   0.5,
+   "boom",
+   0.8
+  ]
+ ],
+ "mute": [
+  [
+   "pot",
+   5,
+   0.2,
+   "glow",
+   0,
+   0
+  ],
+  [
+   "eye",
+   5,
+   0.3,
+   "got",
+   0,
+   -0.2
+  ],
+  [
+   "sun",
+   9,
+   0.3,
+   "oh",
+   0,
+   0
+  ]
+ ]
+}

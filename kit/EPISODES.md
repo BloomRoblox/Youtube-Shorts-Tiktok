@@ -3,9 +3,19 @@
 |---|---|---|---|---|---|---|
 | 2026-12-28 | money | The more money you have, the taller you get | A giant sky gardener grows people with money, like carrots | Grandma mails $20, the sock says "Run" | videos/money-disappear.mp4 | READY |
 | 2026-12-28 | money (first version) | The more money you have, the taller you get | The lonely mayor above the clouds gives his money away | A giant baby catches the coins and becomes mayor | deleted by the owner | REPLACED by the rewrite |
+| 2026-12-28 | shadow | Every morning your shadow goes to work | Shadows run their own city, and Mina's shadow is mayor because she never did anything | She wakes up flat: "Your turn." | videos/shadow-job.mp4 | SENT |
+| 2026-12-28 | egg | Every family gets one egg, nobody knows what's inside | The eggs are baby moons hired to replace a sleepy moon; the family's potato takes the job | An egg arrives from the sun: "Hide the potatoes." | videos/egg-potato.mp4 | SENT |
 
 Status: READY (made, Windsor posts it next), PUBLIC, SENT (the owner uploads it by hand, never auto-publish), HOLD (needs the owner's yes).
 
 Upload details for the money episode
 - Title: In this town, the richest person vanishes every night… and I just got $20 😨 #shorts #roblox
 - Description: The more money you have, the taller you get. So why does the tallest person go missing every night? Would you keep the $20? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for shadow
+- Title: In this town, your shadow has a job… and mine never came home 😳 #shorts #roblox #inthistown
+- Description: Everyone's shadow goes to work at sunrise. What would yours do all day? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for egg
+- Title: In this town, every family hatches an egg… ours was a potato 🥔 #shorts #roblox #inthistown
+- Description: Keep it warm, keep it quiet, and don't lose it like Grandpa did. What would you name the potato? An original animated story made with AI. Not affiliated with Roblox.
