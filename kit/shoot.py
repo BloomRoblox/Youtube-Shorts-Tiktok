@@ -16,7 +16,7 @@ with sync_playwright() as p:
         print('sec/frame',(time.time()-t0)/len(sys.argv[2:]))
     else:
         a,z,o=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4]
-        ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','18','-preset','veryfast','-threads','1','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',f'ep/{EP}/tmp_'+o],stdin=subprocess.PIPE)
+        ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','21','-preset','veryfast','-threads','1','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',f'ep/{EP}/tmp_'+o],stdin=subprocess.PIPE)
         for n in range(a,z): ff.stdin.write(fr(n/30)); n%50==0 and print(n,flush=True)
         ff.stdin.close()
         if ff.wait()==0: import os; os.rename(f'ep/{EP}/tmp_'+o,f'ep/{EP}/'+o); print('done',o)
