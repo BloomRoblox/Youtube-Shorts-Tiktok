@@ -27,3 +27,6 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - Captions sit about 69% down the frame. Keep faces, signs and the joke above that.
 - Never move things by adding a little each frame. Use t, or test frames and halves of the film will not match.
 - Extra moods: teal, dream, gold. Extra cast: ink() living shadows, cat(), dog(). Dark characters need a bright background.
+- No fast flashing lights (police lights, strobes): keep any light change slower than about once a second. The audience is children.
+- Hands, horns and megaphones easily hide faces: keep them at chest height. Sign text needs about 10% spare width.
+- New this time: pink mood (tuba waltz), faces tired / yawn / puff, sounds honk / bigyawn / cluck.

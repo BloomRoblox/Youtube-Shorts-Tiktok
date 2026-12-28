@@ -50,6 +50,15 @@ def score(m,a,z):
         t=T(max(.1,z-a));dr=sum(np.sin(2*np.pi*f(36+key)*x*t+i)/(i+1) for i,x in enumerate((1,1.007,1.5,2.01)));put(b,a,np.tanh(dr)*np.minimum(1,t*8)*(.75+.25*np.sin(2*np.pi*t*bpm/60)),.3)
         k=0;q=60/(bpm*1.15);u=a
         while u<z:put(b,u,kick(),.5);put(b,u,ep(48+key+[0,1,0,3,0,1,6,5][k%8],q*.5),.24);put(b,u+q/2,hat,.12);k+=1;u+=q/2
+    if m=='pink':   # wobbly tuba waltz with a toy whistle
+        k=0;t=a;P=[0,0,5,7,0,-3,5,7];mel=[7,None,4,9,7,None,5,None,9,7,5,None,4,None,7,12,9,None,5,7,9,11,None,7]
+        while t<z:
+            c=48+key+P[(k//3)%8]
+            if k%3==0:put(b,t,np.tanh(1.8*ep(c-12-(5 if (k//3)%2 else 0),q*.9,.008)),.42);put(b,t,kick(),.2)
+            else:[put(b,t,pluck(c+12+x),.13) for x in(0,3 if P[(k//3)%8]==-3 else 4,7)];put(b,t,hat,.08)
+            x=mel[k%24]
+            if x is not None:put(b,t,ep(72+key+x,q*.8,.012),.16)
+            k+=1;t+=q
     if m=='gold':return score('day',a,z)
     if m=='teal':   # cool walking bass, finger snaps, vibraphone
         k=0;t=a;w=[0,3,5,6,7,6,5,3,0,3,7,10,8,7,5,2];q=60/(bpm*1.05)
@@ -81,7 +90,7 @@ def pop(p=500):t=T(.09);return np.sin(2*np.pi*(p*t+p*4*t*t))*np.exp(-t*30)
 def ding():t=T(.8);return sum(np.sin(2*np.pi*q*t)*np.exp(-t*w) for q,w in((1568,6),(2093,5),(4186,10)))/3
 def wh(d):x=noise(d,500,4500);return x*np.sin(np.pi*np.linspace(0,1,len(x)))**2
 def riser(d):t=T(d);return (slide(110,620,d)*.4+noise(d,400,5000)*.5)*(t/d)**2
-FX=dict(meow=lambda:np.sin(2*np.pi*np.cumsum(520+260*np.sin(np.pi*np.linspace(0,1,int(.5*SR))))/SR)*np.hanning(int(.5*SR))*.7,bark=lambda:cat([np.tanh(4*slide(420,190,.11))*.7]*2,.2),bonk=lambda:np.concatenate([kick()*1.3])+np.pad(pop(260),(0,int(.25*SR)-int(.09*SR))),yawn=lambda:slide(330,150,1.1)*np.hanning(int(1.1*SR)),pages=lambda:cat([noise(.09,1200,6000,18)]*3,.13),shimmer=lambda:cat([bell(84+x)*.4 for x in(0,4,7,11,14,16)],.08),crack=lambda:cat([noise(.04,900,6000,60)*1.5 for _ in range(4)],.06),slide_up=lambda:slide(220,900,.45),slide_down=lambda:slide(900,180,.5),coins=lambda:sum(np.pad(clink(r.uniform(2600,5200)),(int(o*SR),SR*2-int(o*SR)))[:SR*2] for o in r.uniform(0,1,36))*.16,
+FX=dict(honk=lambda:cat([np.tanh(3*np.sin(2*np.pi*np.cumsum(233*(1-.12*T(.2)/.2))/SR+1.5*np.sin(2*np.pi*233*T(.2))))*np.hanning(int(.2*SR))**.4*.6]*2,.24),bigyawn=lambda:(slide(150,58,2.0)+.5*slide(302,116,2.0)+noise(2.0,150,900)*.5)*np.hanning(int(2.0*SR)),cluck=lambda:cat([slide(700,420,.07),slide(700,420,.07),slide(600,1100,.16)],.13,.7),meow=lambda:np.sin(2*np.pi*np.cumsum(520+260*np.sin(np.pi*np.linspace(0,1,int(.5*SR))))/SR)*np.hanning(int(.5*SR))*.7,bark=lambda:cat([np.tanh(4*slide(420,190,.11))*.7]*2,.2),bonk=lambda:np.concatenate([kick()*1.3])+np.pad(pop(260),(0,int(.25*SR)-int(.09*SR))),yawn=lambda:slide(330,150,1.1)*np.hanning(int(1.1*SR)),pages=lambda:cat([noise(.09,1200,6000,18)]*3,.13),shimmer=lambda:cat([bell(84+x)*.4 for x in(0,4,7,11,14,16)],.08),crack=lambda:cat([noise(.04,900,6000,60)*1.5 for _ in range(4)],.06),slide_up=lambda:slide(220,900,.45),slide_down=lambda:slide(900,180,.5),coins=lambda:sum(np.pad(clink(r.uniform(2600,5200)),(int(o*SR),SR*2-int(o*SR)))[:SR*2] for o in r.uniform(0,1,36))*.16,
  flutter=lambda:cat([noise(.06,1500,7000,30) for _ in range(12)],.05,.6),pops=lambda:cat([pop(550+(i%2)*250) for i in range(6)],.17,.6),boom=boom,thud=lambda:kick()*1.2,whoosh_long=lambda:wh(1.1),
  pop=pop,clink=lambda:clink(2300),boing=boing,boing_hi=lambda:boing(260,.4),wind=lambda:noise(1.6,200,900)*np.hanning(int(1.6*SR)),yank=lambda:np.concatenate([kick()*.8+noise(.25,300,3000,14)*.5,slide(260,1500,.4)*.45]),
  crickets=lambda:cat([np.sin(2*np.pi*4300*T(.03))*np.hanning(1440) for _ in range(6)],.075,.3),tiptoe=lambda:cat([pluck(60+x)*.7 for x in(0,1,3,1,4,3)],.17),ding=ding,riser=lambda:riser(.62),riser_short=lambda:riser(.7),

@@ -1,0 +1,762 @@
+{
+ "title": "In this town, yawning is illegal… and I just let one out 🥱 #shorts #roblox",
+ "key": 1,
+ "bpm": 150,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, it's illegal to yawn.",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "honk",
+   "text": "If you feel one coming, you have to honk.",
+   "cap": [
+    5,
+    4
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "ban",
+   "text": "Bedtime stories are banned.",
+   "cap": [
+    2,
+    2
+   ],
+   "gap": 0.05
+  },
+  {
+   "id": "uncle",
+   "text": "So are my uncle's vacation photos.",
+   "cap": [
+    4,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "me",
+   "text": "And me? I deliver newspapers. At five in the morning.",
+   "cap": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "why",
+   "text": "Nobody says why. They just look up, and walk faster.",
+   "cap": [
+    3,
+    4,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "weird",
+   "text": "The sky is pink. The ground is squishy.",
+   "cap": [
+    4,
+    4
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "snow",
+   "text": "And every day at seven, it snows. Mint.",
+   "cap": [
+    5,
+    2,
+    1
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "mon",
+   "text": "Then on Monday, I felt one coming.",
+   "cap": [
+    3,
+    2,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "try",
+   "text": "I honked. I hopped. I did the chicken dance.",
+   "cap": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "out",
+   "text": "It got out.",
+   "cap": [
+    3
+   ],
+   "gap": 1.1
+  },
+  {
+   "id": "fish",
+   "text": "My goldfish caught it.",
+   "cap": [
+    2,
+    2
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "band",
+   "text": "Then the mayor. Then the whole marching band.",
+   "cap": [
+    3,
+    3,
+    2
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "quiet",
+   "text": "Then it got very quiet.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "sky",
+   "text": "And the sky yawned.",
+   "cap": [
+    4
+   ],
+   "gap": 1.0
+  },
+  {
+   "id": "mtn",
+   "text": "The white mountains lifted up. And behind them, was daylight.",
+   "cap": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "teeth",
+   "text": "They weren't mountains. They were teeth.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "hippo",
+   "text": "We live in a hippo.",
+   "cap": [
+    5
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "ger",
+   "text": "His name is Gerald.",
+   "cap": [
+    4
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "lib",
+   "text": "And the last time he yawned, we lost the library.",
+   "cap": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "but",
+   "text": "But Gerald just looked at us, and smiled.",
+   "cap": [
+    4,
+    2,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "joke",
+   "text": "So now we tell him jokes. When he laughs, we get sunshine.",
+   "cap": [
+    4,
+    2,
+    3,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "prob",
+   "text": "There's just one problem.",
+   "cap": [
+    4
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "den",
+   "text": "On Tuesday, Gerald has the dentist.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "act",
+   "text": "Everybody. Act like teeth.",
+   "cap": [
+    1,
+    3
+   ],
+   "gap": 1.7,
+   "voice": "granny",
+   "color": "#ffb3e6"
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "pink"
+  ],
+  [
+   "quiet",
+   0,
+   "night"
+  ],
+  [
+   "mtn",
+   5,
+   "day"
+  ],
+  [
+   "lib",
+   0,
+   "teal"
+  ],
+  [
+   "but",
+   0,
+   "day"
+  ],
+  [
+   "joke",
+   0,
+   "pink"
+  ],
+  [
+   "den",
+   0,
+   "day"
+  ],
+  [
+   "act",
+   0,
+   "pink"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   0,
+   0,
+   "alarm",
+   0.35
+  ],
+  [
+   "rule",
+   3,
+   0,
+   "boom",
+   0.7
+  ],
+  [
+   "honk",
+   0,
+   0,
+   "glitch",
+   0.25
+  ],
+  [
+   "honk",
+   8,
+   0.05,
+   "honk",
+   0.9
+  ],
+  [
+   "ban",
+   0,
+   0,
+   "clink",
+   0.7
+  ],
+  [
+   "ban",
+   3,
+   0,
+   "thud",
+   0.7
+  ],
+  [
+   "uncle",
+   0,
+   0,
+   "tape",
+   0.35
+  ],
+  [
+   "uncle",
+   4,
+   0.1,
+   "yawn",
+   0.4
+  ],
+  [
+   "me",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "me",
+   2,
+   0,
+   "pages",
+   0.7
+  ],
+  [
+   "me",
+   4,
+   0.25,
+   "bonk",
+   0.7
+  ],
+  [
+   "me",
+   5,
+   0,
+   "tiptoe",
+   0.6
+  ],
+  [
+   "why",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "why",
+   3,
+   0,
+   "slide_up",
+   0.3
+  ],
+  [
+   "why",
+   7,
+   0,
+   "flutter",
+   0.6
+  ],
+  [
+   "weird",
+   0,
+   0,
+   "shimmer",
+   0.6
+  ],
+  [
+   "weird",
+   4,
+   0,
+   "boing",
+   0.7
+  ],
+  [
+   "weird",
+   7,
+   0,
+   "boing_hi",
+   0.6
+  ],
+  [
+   "snow",
+   0,
+   0,
+   "wind",
+   0.5
+  ],
+  [
+   "snow",
+   5,
+   0,
+   "shimmer",
+   0.5
+  ],
+  [
+   "snow",
+   7,
+   0.2,
+   "ding",
+   0.6
+  ],
+  [
+   "mon",
+   0,
+   0,
+   "tiptoe",
+   0.5
+  ],
+  [
+   "mon",
+   3,
+   0,
+   "riser",
+   0.6
+  ],
+  [
+   "try",
+   1,
+   0.1,
+   "honk",
+   0.9
+  ],
+  [
+   "try",
+   3,
+   0,
+   "boing",
+   0.7
+  ],
+  [
+   "try",
+   4,
+   0,
+   "cluck",
+   0.7
+  ],
+  [
+   "try",
+   8,
+   0,
+   "cluck",
+   0.7
+  ],
+  [
+   "out",
+   0,
+   -0.1,
+   "boom",
+   0.6
+  ],
+  [
+   "out",
+   1,
+   0,
+   "bigyawn",
+   0.9
+  ],
+  [
+   "fish",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "fish",
+   2,
+   0,
+   "yawn",
+   0.5
+  ],
+  [
+   "fish",
+   3,
+   0.2,
+   "pops",
+   0.5
+  ],
+  [
+   "band",
+   0,
+   0,
+   "yawn",
+   0.5
+  ],
+  [
+   "band",
+   2,
+   0.2,
+   "boing",
+   0.5
+  ],
+  [
+   "band",
+   3,
+   0.3,
+   "honk",
+   0.3
+  ],
+  [
+   "band",
+   6,
+   0,
+   "slide_down",
+   0.5
+  ],
+  [
+   "quiet",
+   2,
+   0.5,
+   "crickets",
+   0.6
+  ],
+  [
+   "sky",
+   0,
+   -0.1,
+   "boom",
+   0.7
+  ],
+  [
+   "sky",
+   2,
+   0,
+   "bigyawn",
+   1.3
+  ],
+  [
+   "sky",
+   3,
+   0.6,
+   "growl",
+   0.5
+  ],
+  [
+   "mtn",
+   0,
+   0.2,
+   "wind",
+   0.6
+  ],
+  [
+   "mtn",
+   5,
+   0,
+   "shimmer",
+   0.8
+  ],
+  [
+   "teeth",
+   0,
+   0.1,
+   "knock",
+   0.8
+  ],
+  [
+   "teeth",
+   5,
+   0,
+   "ding",
+   0.6
+  ],
+  [
+   "hippo",
+   0,
+   -0.15,
+   "riser_short",
+   0.4
+  ],
+  [
+   "hippo",
+   4,
+   0,
+   "boom",
+   1
+  ],
+  [
+   "ger",
+   0,
+   0.1,
+   "pop",
+   0.5
+  ],
+  [
+   "ger",
+   3,
+   0,
+   "ding",
+   0.6
+  ],
+  [
+   "lib",
+   0,
+   0.2,
+   "slide_down",
+   0.5
+  ],
+  [
+   "lib",
+   6,
+   0,
+   "cork",
+   0.7
+  ],
+  [
+   "lib",
+   9,
+   0.1,
+   "boing",
+   0.5
+  ],
+  [
+   "but",
+   0,
+   0,
+   "tiptoe",
+   0.5
+  ],
+  [
+   "but",
+   7,
+   0,
+   "shimmer",
+   0.6
+  ],
+  [
+   "joke",
+   0,
+   0,
+   "pop",
+   0.4
+  ],
+  [
+   "joke",
+   5,
+   0.1,
+   "laugh",
+   0.5
+  ],
+  [
+   "joke",
+   6,
+   0,
+   "laugh",
+   0.4
+  ],
+  [
+   "joke",
+   11,
+   0,
+   "shimmer",
+   0.7
+  ],
+  [
+   "prob",
+   0,
+   0,
+   "pages",
+   0.6
+  ],
+  [
+   "den",
+   0,
+   0,
+   "sting",
+   0.6
+  ],
+  [
+   "den",
+   5,
+   0.1,
+   "slide_up",
+   0.35
+  ],
+  [
+   "act",
+   0,
+   -0.1,
+   "alarm",
+   0.4
+  ],
+  [
+   "act",
+   1,
+   0,
+   "flutter",
+   0.6
+  ],
+  [
+   "act",
+   3,
+   0.5,
+   "ding",
+   0.5
+  ],
+  [
+   "act",
+   3,
+   1.25,
+   "riser",
+   0.6
+  ]
+ ],
+ "mute": [
+  [
+   "out",
+   0,
+   0,
+   "fish",
+   0,
+   0
+  ],
+  [
+   "quiet",
+   2,
+   0.4,
+   "mtn",
+   0,
+   0
+  ],
+  [
+   "act",
+   3,
+   0.5,
+   "end",
+   0,
+   0
+  ]
+ ]
+}
