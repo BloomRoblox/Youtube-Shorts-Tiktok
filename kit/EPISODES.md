@@ -1,7 +1,7 @@
 # Episodes made (never repeat a rule, reveal or ending)
 | Date | Name | Rule | Reveal | Ending | YouTube | Status |
 |---|---|---|---|---|---|---|
-| 2026-12-28 | money | The more money you have, the taller you get | A giant sky gardener grows people with money, like carrots | Grandma mails $20, the sock says "Run" | videos/money-disappear.mp4 | READY |
+| 2026-12-28 | money | The more money you have, the taller you get | A giant sky gardener grows people with money, like carrots | Grandma mails $20, the sock says "Run" | https://www.youtube.com/watch?v=Kax_8HC13fY (posted 3:07 AM ET Dec 28, this used that day's Windsor upload) | PUBLIC |
 | 2026-12-28 | money (first version) | The more money you have, the taller you get | The lonely mayor above the clouds gives his money away | A giant baby catches the coins and becomes mayor | deleted by the owner | REPLACED by the rewrite |
 | 2026-12-28 | shadow | Every morning your shadow goes to work | Shadows run their own city, and Mina's shadow is mayor because she never did anything | She wakes up flat: "Your turn." | videos/shadow-job.mp4 | SENT |
 | 2026-12-28 | egg | Every family gets one egg, nobody knows what's inside | The eggs are baby moons hired to replace a sleepy moon; the family's potato takes the job | An egg arrives from the sun: "Hide the potatoes." | videos/egg-potato.mp4 | SENT |
