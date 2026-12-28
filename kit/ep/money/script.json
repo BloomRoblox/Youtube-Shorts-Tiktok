@@ -1,0 +1,103 @@
+{
+ "title": "In this town, being rich makes you DISAPPEAR \ud83d\ude28 #shorts #roblox #inthistown",
+ "lines": [
+  { "id": "rule", "text": "In this town, the more money you have, the taller you get.", "cap": [  3,  3,  2,  2,  2 ], "gap": 0.06
+  },
+  { "id": "mail", "text": "The mailman got a raise, so now he delivers mail down the chimney.", "cap": [  2,  3,  2,  2,  2,  2 ], "gap": 0.06
+  },
+  { "id": "mayor", "text": "The mayor's so rich, nobody has ever seen his face.", "cap": [  2,  2,  3,  3 ], "gap": 0.05
+  },
+  { "id": "knee", "text": "We just wave at his knees.", "cap": [  3,  3 ], "gap": 0.15
+  },
+  { "id": "me", "text": "I have one penny, so I live in a shoe, with a sock named Kevin.", "cap": [  4,  3,  3,  3,  2 ], "gap": 0.3
+  },
+  { "id": "miss", "text": "But every night, the tallest person in town disappeared.", "cap": [  3,  3,  2,  1 ], "gap": 0.2
+  },
+  { "id": "gone", "text": "First the banker. Then the dentist. All they left behind were their shoes.", "cap": [  3,  3,  4,  3 ], "gap": 0.15
+  },
+  { "id": "moved", "text": "The grown-ups said they moved to Florida.", "cap": [  2,  3,  2 ], "gap": 0.3
+  },
+  { "id": "sneak", "text": "So at midnight, Kevin and I snuck out.", "cap": [  3,  3,  2 ], "gap": 0.15
+  },
+  { "id": "coins", "text": "And money started falling from the sky.", "cap": [  2,  2,  3 ], "gap": 0.15
+  },
+  { "id": "look", "text": "I looked up. And something looked back.", "cap": [  3,  2,  2 ], "gap": 0.55
+  },
+  { "id": "truth", "text": "It turns out, the money was never a gift. It was plant food.", "cap": [  3,  2,  4,  2,  2 ], "gap": 0.12
+  },
+  { "id": "carrot", "text": "A giant was growing us. Like carrots.", "cap": [  2,  3,  2 ], "gap": 0.4
+  },
+  { "id": "plan", "text": "So the whole town threw their money away, and we shrank.", "cap": [  4,  4,  3 ], "gap": 0.1
+  },
+  { "id": "safe", "text": "Too small to pick. We were finally safe.", "cap": [  4,  2,  2 ], "gap": 0.3
+  },
+  { "id": "gran", "text": "Then my grandma mailed me twenty dollars.", "cap": [  3,  2,  2 ], "gap": 0.6
+  },
+  { "id": "run", "text": "Run.", "voice": "deep", "color": "#ff9a3d", "cap": [  1 ], "gap": 0.95
+  }
+ ],
+ "moods": [
+  [ "rule", 0, "day"],
+  [ "miss", 0, "night"],
+  [ "moved", 0, "day"],
+  [ "sneak", 0, "night"],
+  [ "look", 3, "red"],
+  [ "plan", 0, "red"],
+  [ "safe", 0, "day"],
+  [ "run", 0, "red"]
+ ],
+ "sfx": [
+  [ "rule", 8, 0.15, "slide_up", 0.25],
+  [ "rule", 8, 0, "coins", 0.5],
+  [ "mail", 0, 0, "coins", 0.3],
+  [ "mail", 5, 0.05, "flutter", 0.6],
+  [ "mail", 8, 0, "pops", 0.5],
+  [ "mail", 11, 0, "flutter", 0.6],
+  [ "mayor", 0, 0.45, "boom", 1],
+  [ "mayor", 4, 0, "whoosh_long", 0.6],
+  [ "knee", 0, 0, "pops", 0.4],
+  [ "me", 2, 0, "clink", 0.4],
+  [ "me", 4, 0.1, "pop", 0.6],
+  [ "me", 10, 0, "boing", 0.6],
+  [ "me", 14, 0, "boing_hi", 0.4],
+  [ "miss", 0, 0, "wind", 0.5],
+  [ "miss", 3, 0.42, "yank", 0.9],
+  [ "miss", 8, 0.1, "thud", 0.7],
+  [ "gone", 0, 0, "thud", 0.8],
+  [ "gone", 3, 0.42, "yank", 0.9],
+  [ "gone", 6, 0, "wind", 0.4],
+  [ "moved", 0, 0, "pop", 0.5],
+  [ "moved", 4, 0.1, "boing", 0.6],
+  [ "moved", 6, 0.35, "crickets", 0.5],
+  [ "sneak", 0, 0, "wind", 0.5],
+  [ "sneak", 3, 0, "tiptoe", 0.6],
+  [ "coins", 0, 0.24, "ding", 0.6],
+  [ "coins", 0, 0.24, "boing_hi", 0.5],
+  [ "coins", 2, 0, "coins", 0.9],
+  [ "look", 0, 0, "riser", 0.7],
+  [ "look", 3, 0.1, "boom", 1],
+  [ "look", 3, 0.2, "growl", 0.7],
+  [ "look", 6, 0.3, "sting", 0.6],
+  [ "truth", 0, 0, "tape", 0.5],
+  [ "truth", 0, 0, "coins", 0.4],
+  [ "truth", 9, 0, "boom", 0.7],
+  [ "truth", 9, 0, "coins", 0.7],
+  [ "carrot", 0, 0, "pops", 0.4],
+  [ "carrot", 5, 0.35, "cork", 1],
+  [ "carrot", 5, 0.37, "slide_up", 0.3],
+  [ "plan", 0, 0, "coins", 0.9],
+  [ "plan", 8, 0.1, "slide_down", 0.35],
+  [ "safe", 0, 0, "tiptoe", 0.5],
+  [ "safe", 4, 0, "ding", 0.6],
+  [ "gran", 0, 0, "pop", 0.5],
+  [ "gran", 4, -0.1, "ding", 0.5],
+  [ "gran", 6, 0.5, "steps_up", 0.7],
+  [ "run", 0, -0.3, "boom", 0.9],
+  [ "run", 0, 0.65, "riser_short", 0.8],
+  [ "run", 0, 1.35, "boom", 1]
+ ],
+ "mute": [
+  [ "moved", 6, 0.35, "sneak", 0, 0],
+  [ "gran", 6, 0.35, "run", 0, -0.3]
+ ]
+}

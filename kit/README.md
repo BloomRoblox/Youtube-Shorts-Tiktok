@@ -1,0 +1,21 @@
+# "In this town" Shorts kit
+Blocky 3D story videos, 1080x1920, 30 fps, drawn in code with an AI narrator, original music and captions.
+
+## Make an episode
+1. `kit/setup.sh` (fresh workspace only)
+2. Make `kit/ep/NAME/script.json` and `kit/ep/NAME/shots.js`. Copy the shape of `ep/money`, never its story, jokes or shots.
+3. `python3 voice.py NAME` records the lines and times every word.
+4. `python3 check.py NAME` prints shot lengths and draws one frame per shot in `ep/NAME/sheet.jpg`. LOOK at it. Fix hidden faces, cropped heads, captions over the joke. Redraw until it is right.
+5. `python3 audio.py NAME`, then `./film.sh NAME` in the background (6-9 min). Look at frames of `final.mp4`.
+
+script.json: `lines` (id, text, voice, `cap` = words per caption, must add up to the word count, last word is the big coloured one; `gap` seconds after), `moods` [line, word, day|night|red], `sfx` [line, word, offset, name, gain] (names are the FX list in audio.py), `mute` ranges for silent punchlines, `key`, `bpm`, `title`.
+shots.js: list of [startTime, build, options]. `A(line, word)` is when a word is said, `End(line)` when a line ends. `build()` makes a scene and returns `t => {...}`, which must depend only on t. Options: gray (flashback), black (cut to black after s).
+Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
+
+## House style
+- Story: the strange rule in the first 3 seconds. Funny examples of it. One kid it hits hardest. A mystery at night (purple). The red reveal of why the rule exists. A fix. One last-second twist.
+- 40-75 seconds, a new shot every 1-1.7 s, a visual joke in most shots, giant close-ups, lopsided googly eyes, moustaches, wild hair, deadpan narrator.
+- The audience is children: spooky-silly only. The scary thing turns out goofy and nobody is really hurt. No gore, weapons, death, cruelty, dares kids could copy, romance, or real people, brands and copyrighted characters.
+- Every episode must differ clearly: new rule, new hero look, new places and props, new ending, new key and tempo. YouTube does not pay channels whose videos look made from one template.
+- Honest titles: they must match what happens. Max 3 hashtags.
+- Do not copy another creator's story, characters or script. Trends are for topics and pacing.

@@ -1,0 +1,13 @@
+node_modules
+*.onnx
+*.bin
+*.wav
+*.log
+__pycache__
+kit/ep/*/*.mp4
+kit/ep/*/*.jpg
+kit/ep/*/*/
+kit/ep/*/timing.json
+kit/ep/*/shots.json
+kit/ep/*/l.txt
+package*.json
