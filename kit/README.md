@@ -13,8 +13,9 @@ shots.js: list of [startTime, build, options]. `A(line, word)` is when a word is
 Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 
 ## House style
-- Story: the strange rule in the first 3 seconds. Funny examples of it. One kid it hits hardest. A mystery at night (purple). The red reveal of why the rule exists. A fix. One last-second twist.
-- 40-75 seconds, a new shot every 1-1.7 s, a visual joke in most shots, giant close-ups, lopsided googly eyes, moustaches, wild hair, deadpan narrator.
+- Story: the strange rule in the first 3 seconds. Funny examples of it. One kid it hits hardest. A mystery, a surprising reveal of why the rule exists, a last-second twist. The bright, purple, red order is one option: vary the order, places and structure so episodes do not feel like one template.
+- Read HOOKS.md first: hooks, titles, descriptions and the idea bank.
+- 45-65 seconds, a new shot every 1-1.7 s, a visual joke in most shots, giant close-ups, lopsided googly eyes, moustaches, wild hair, deadpan narrator.
 - The audience is children: spooky-silly only. The scary thing turns out goofy and nobody is really hurt. No gore, weapons, death, cruelty, dares kids could copy, romance, or real people, brands and copyrighted characters.
 - Every episode must differ clearly: new rule, new hero look, new places and props, new ending, new key and tempo. YouTube does not pay channels whose videos look made from one template.
 - Honest titles: they must match what happens. Max 3 hashtags.
