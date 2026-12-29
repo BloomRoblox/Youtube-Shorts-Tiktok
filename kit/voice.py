@@ -4,7 +4,7 @@ from pocketsphinx import Decoder
 from kokoro_onnx import Kokoro
 E='ep/'+sys.argv[1]+'/';J=json.load(open(E+'script.json'));k=Kokoro('k.onnx','voices.bin');SR=48000
 # name: (kokoro voice, speed, pitch factor, keep length?)
-V=dict(narrator=('am_liam',.76,1.56,0),deep=('am_onyx',.95,.8,1),mayor=('am_onyx',.98,.88,1),squeaky=('af_heart',1.,1.75,1),granny=('bf_emma',.95,1.12,1),kid=('af_bella',1.,1.4,1),stairs=('bf_isabella',.86,.9,1),doug=('am_michael',.86,.74,1),brenda=('bf_emma',.86,.76,1),crab=('am_puck',1.02,1.5,1))
+V=dict(narrator=('am_liam',.76,1.56,0),deep=('am_onyx',.95,.8,1),mayor=('am_onyx',.98,.88,1),squeaky=('af_heart',1.,1.75,1),granny=('bf_emma',.95,1.12,1),kid=('af_bella',1.,1.4,1),stairs=('bf_isabella',.86,.9,1),doug=('am_michael',.86,.74,1),brenda=('bf_emma',.86,.76,1),crab=('am_puck',1.02,1.5,1),captain=('am_onyx',.84,.72,1))
 for L in J['lines']:assert sum(L['cap'])==len(L['text'].split()),('caption groups do not match word count',L['id'],len(L['text'].split()))
 t=.05;out=[];meta=[]
 for L in J['lines']:
@@ -15,7 +15,7 @@ for L in J['lines']:
     subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/a.wav','-ar','16000','-ac','1','/tmp/c.wav'],check=True)
     p,_=sf.read('/tmp/c.wav',dtype='int16');z=np.zeros(3200,'int16');al=Decoder(samprate=16000,loglevel='FATAL')
     try:
-        al.set_align_text(re.sub(r"[^a-z' ]",'',L['text'].lower()));al.start_utt();al.process_raw(np.concatenate([z,p,z]).tobytes(),full_utt=True);al.end_utt()
+        al.set_align_text(' '.join({'itched':'itch','floatie':'floating','coo':'coup'}.get(w,w) for w in re.sub(r"[^a-z' ]",'',L['text'].lower()).split()));al.start_utt();al.process_raw(np.concatenate([z,p,z]).tobytes(),full_utt=True);al.end_utt()
         g=[x.start_frame*.01-.2 for x in al.seg() if x.word[0] not in '<['];assert len(g)==len(ws)
         st=[max(0,x*d/(len(a)/sr)) for x in g]+[d]
     except Exception as e:

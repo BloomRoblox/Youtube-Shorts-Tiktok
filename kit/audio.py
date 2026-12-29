@@ -133,6 +133,44 @@ def score(m,a,z):
             x=mel[k%32]
             if x is not None:put(b,t,br(60+key+x,q*.8),.12)
             k+=1;t+=q/2
+    if m=='plaza':  # quick mandolin tarantella in 6/8, tremolo tune over oom-pah-pah guitar
+        k=0;t=a;q=60/bpm/3*1.06;P=[0,0,7,7,7,7,0,0,5,5,0,0,7,7,0,0];mel=[7,None,7,8,7,6,7,None,None,12,None,None,11,None,11,12,11,9,8,None,None,5,None,None,8,None,8,9,8,7,5,None,None,2,None,None,3,None,5,7,8,7,3,None,None,0,None,None]
+        def md(m_,d):
+            x=np.zeros(int(d*SR)+SR//3)
+            for j in range(max(1,int(d/.075))):i=int(j*.075*SR);p=pluck(m_)*(1 if j==0 else .55);x[i:i+len(p)]+=p[:len(x)-i]
+            return x
+        while t<z:
+            r_=P[(k//6)%16];c=48+key+r_-(12 if r_>6 else 0);th=4 if r_==7 else 3
+            if k%6==0:put(b,t,ep(c-(0 if c<46 else 12),q*2.2),.42);put(b,t,kick(),.25)
+            if k%6==3:put(b,t,ep(c-(0 if c<46 else 12)+7,q*2),.3);put(b,t,snap,.1)
+            if k%3:[put(b,t,pluck(c+12+x),.11) for x in(0,th,7)]
+            put(b,t,hat,.09 if k%3==0 else .04)
+            x=mel[k%48]
+            if x is not None:
+                nx=1
+                while mel[(k+nx)%48] is None and nx<4:nx+=1
+                put(b,t,md(72+key+x,q*nx*.9),.2)
+            k+=1;t+=q
+    if m=='still':  # holding your breath: heartbeat, one high held note, plucks that almost move
+        k=0;t=a;q=60/bpm;mel=[None,None,0,None,None,1,None,None,None,3,None,1,None,None,None,None]
+        x=T(max(.2,z-a));put(b,a,(np.sin(2*np.pi*f(84+key)*x+.6*np.sin(2*np.pi*5*x))+.5*np.sin(2*np.pi*f(79+key)*x))*np.minimum(1,x*2),.045)
+        while t<z:
+            if k%4==0:put(b,t,kick(),.5);put(b,t+q*.32,kick(),.3)
+            if k%8==0:put(b,t,ep(36+key,q*4,.004),.25)
+            if mel[k%16] is not None:put(b,t,pluck(67+key+mel[k%16]),.32);put(b,t+.09,pluck(79+key+mel[k%16]),.1)
+            k+=1;t+=q/2
+    if m=='pan':    # lazy steel-drum beach tune with off-beat skanks and shaker
+        k=0;t=a;q=60/bpm*.98;P=[0,5,7,0,-3,5,7,0];mel=[4,None,7,None,9,7,None,4,None,5,None,9,7,None,5,None,2,None,5,7,None,11,None,9,7,None,None,4,None,None,None,None]
+        def pan(m_):x=T(.7);return (np.sin(2*np.pi*f(m_)*x+.5*np.sin(2*np.pi*f(m_)*2*x)*np.exp(-x*20))+.55*np.sin(2*np.pi*2*f(m_)*x)*np.exp(-x*5)+.2*np.sin(2*np.pi*3.01*f(m_)*x)*np.exp(-x*9))*np.exp(-x*6)*np.minimum(1,x*200)
+        while t<z:
+            c=48+key+P[(k//8)%8];mi=P[(k//8)%8]==-3
+            if k%8 in(0,3,6):put(b,t,ep(c-(12 if c>45 else 0)+(7 if k%8==6 else 0),q*.7),.45)
+            if k%2:[put(b,t,pluck(c+12+x),.15) for x in(0,3 if mi else 4,7)]
+            if k%8==4:put(b,t,snap,.18)
+            if k%8==0:put(b,t,kick(),.3)
+            put(b,t,hat,.09);put(b,t+q/4,hat,.05);x=mel[k%32]
+            if x is not None:put(b,t,pan(72+key+x),.24);put(b,t,pan(60+key+x),.1)
+            k+=1;t+=q/2
     if m=='gold':return score('day',a,z)
     if m=='teal':   # cool walking bass, finger snaps, vibraphone
         k=0;t=a;w=[0,3,5,6,7,6,5,3,0,3,7,10,8,7,5,2];q=60/(bpm*1.05)
@@ -179,6 +217,9 @@ FX.update(giggle=lambda:cat([slide(620-40*i+120*(i%2),880-60*i,.075)*np.hanning(
  shutter=lambda:cat([noise(.035,1500,9000,70)*2.2,noise(.05,900,6000,60)*1.8],.075),roll=lambda:noise(1.0,90,520)*(.6+.4*np.sin(2*np.pi*9*T(1.0)))*np.hanning(int(1.0*SR))*2,zip=lambda:slide(240,1500,.35)*np.hanning(int(.35*SR))+wh(.35)*.6,
  vac=lambda:(np.tanh(3*slide(105,125,1.1))*.35+noise(1.1,400,3000)*.4)*np.hanning(int(1.1*SR)),bleat=lambda:np.tanh(3*slide(430,370,.6)*(1+.8*np.sin(2*np.pi*17*T(.6))))*np.hanning(int(.6*SR))*.6,
  whale=lambda:(np.sin(2*np.pi*np.cumsum(180+90*np.sin(np.pi*1.5*np.linspace(0,1,int(1.5*SR))))/SR)+.4*np.sin(2*np.pi*np.cumsum(362+180*np.sin(np.pi*1.5*np.linspace(0,1,int(1.5*SR))))/SR))*np.hanning(int(1.5*SR))*.8)
+FX.update(poof=lambda:noise(.55,250,3500,6)*np.minimum(1,T(.55)*40)*1.3,coo=lambda:cat([slide(330,420,.16)*np.hanning(int(.16*SR)),np.sin(2*np.pi*430*T(.42)+2.5*np.sin(2*np.pi*22*T(.42)))*np.hanning(int(.42*SR))],.2,.9),scribble=lambda:cat([noise(.07,2500,9000,20)*1.2 for _ in range(6)],.085),
+ whistle=lambda:np.sin(2*np.pi*2350*T(.5)+6*np.sin(2*np.pi*32*T(.5)))*np.hanning(int(.5*SR))**.4*.35,jingle=lambda:cat([bell(84+x)[:int(.5*SR)]*.6 for x in(0,4,2,7,4,9,7)],.15),neigh=lambda:np.tanh(3*np.sin(2*np.pi*np.cumsum((900-500*np.linspace(0,1,int(.8*SR)))*(1+.13*np.sin(2*np.pi*13*T(.8))))/SR))*np.hanning(int(.8*SR))*.4,
+ grind=lambda:noise(.7,120,900)*(.4+.6*np.abs(np.sin(2*np.pi*11*T(.7))))*np.hanning(int(.7*SR))*2.2)
 for i,c in enumerate(SH[1:]):put(fx,c-.1,wh(.22),.2+.14*(i%2))
 for i,k,o,nm,g_ in S['sfx']:put(fx,at(i,k,o),FX[nm](),g_)
 rms=lambda x:np.sqrt(np.mean(x[np.abs(x)>1e-3]**2))

@@ -9,6 +9,7 @@
 | 2026-12-28 | stairs | The stairs count everyone out loud, and always count one extra for Nia | A tiny frog in a bathrobe lives in her hair; the stairs count so nobody little gets missed | The stairs say "Nineteen": his cousins moved in | videos/stairs-count.mp4 | SENT |
 | 2026-12-28 | gravity | Gravity takes a lunch break every day at noon, and everything floats for ten minutes | Gravity is Doug, a four-armed office worker who holds every string by hand; his sandwich floats away each time he lets go, so he has never had lunch | Somebody tells Doug about weekends: "Everybody. Get the boots." | videos/gravity-lunch.mp4 | SENT |
 | 2026-12-29 | ocean | Everybody has to flatten the ocean every night, with rolling pins | The ocean is a polka-dot dress worn by a whale named Brenda and the islands are its buttons; she has picture day every morning and giggles because Fig tickles wrinkle nine | One perfect picture, then the crab photographer says "Now a silly one!" and every wrinkle comes back | https://www.youtube.com/watch?v=iyCesPu-0Kg (posted through Windsor at 6:08 AM ET Dec 29, that day's upload) | PUBLIC |
+| 2026-12-29 | statue | Everybody takes turns being the town statue, covered in flour, and you can't move | The real statues are on a beach vacation booked by the pigeons; they forgot how to wiggle, so the pigeons picked Tilly, who never stands still, to teach them | The pigeons want a vacation too, so the whole town covers for them: "Coo." | videos/statue-wiggle.mp4 | SENT |
 
 Status: READY (made, Windsor posts it next), PUBLIC, SENT (the owner uploads it by hand, never auto-publish), HOLD (needs the owner's yes).
 
@@ -39,3 +40,7 @@ Upload details for gravity
 Upload details for ocean
 - Title: In this town, we flatten the ocean every night… and wrinkle nine just giggled 😳 #shorts #roblox
 - Description: Grandpa takes the big waves. The goat does the corners. Fig gets the one wrinkle that laughs. Did you spot what the islands really are before the end? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for statue
+- Title: In this town, we take turns being the statue… and I can't stand still 😳 #shorts #roblox
+- Description: Monday was the baker. The horse takes two dads. Friday is Tilly, and her nose just started to itch. How long could you stay still? An original animated story made with AI. Not affiliated with Roblox.

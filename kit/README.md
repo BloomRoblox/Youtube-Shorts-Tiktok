@@ -38,3 +38,6 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - Added with ocean: moods shanty (squeezebox), abyss (deep chimes) and grand (little brass parade), voices brenda / crab, sounds giggle / hic / shutter / roll / zip / vac / bleat / whale. In ep/ocean/shots.js `sea(s, f)` is a cloth surface shaped by any height function, and `bmp` / `fold` make bumps and waves.
 - To lift a joke above the caption, lower the point the camera looks at by 1 to 2 units. That fixed most of the hidden props here.
 - White shapes, not dark ones, for laughing eyes on a dark character.
+- Added with statue: moods plaza (mandolin tarantella), still (heartbeat and one held note) and pan (steel drums), voice captain, sounds poof / coo / scribble / whistle / jingle / neigh / grind. In ep/statue/shots.js `flour` / `stone` repaint any character in one material (`set(false)` turns it back, `keep` protects a part), and `puff` / `drops` make clouds and splashes.
+- A busy street of houses fights with the characters. Starting the fog 17 units away fades it and makes faces pop.
+- Never show anyone riding on the outside or roof of a vehicle. Give the bus an open top with high sides and seat them inside.

@@ -1,0 +1,837 @@
+{
+ "title": "In this town, we take turns being the statue… and I can't stand still 😳 #shorts #roblox",
+ "key": -1,
+ "bpm": 118,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, we take turns being the statue.",
+   "cap": [
+    3,
+    4,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "flour",
+   "text": "They cover you in flour, and you can't move.",
+   "cap": [
+    3,
+    2,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "bak",
+   "text": "Monday was the baker.",
+   "cap": [
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "gran",
+   "text": "Tuesday was Grandma. She fell asleep. Best statue we ever had.",
+   "cap": [
+    3,
+    3,
+    5
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "horse",
+   "text": "The horse takes two dads.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "pig",
+   "text": "And if you move, the pigeons write it down.",
+   "cap": [
+    4,
+    2,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "where",
+   "text": "Nobody knows where the real statues went.",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "til",
+   "text": "I'm Tilly. I have never stood still.",
+   "cap": [
+    2,
+    5
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "bed",
+   "text": "I even wiggle in my sleep.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "turn",
+   "text": "And Friday was my turn.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "m1",
+   "text": "Minute one. My nose itched.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "m2",
+   "text": "Minute two. My foot started dancing.",
+   "cap": [
+    2,
+    4
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "m3",
+   "text": "Minute three. The ice cream truck.",
+   "cap": [
+    2,
+    4
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "gone",
+   "text": "I was gone.",
+   "cap": [
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "tick",
+   "text": "And the pigeons gave me a ticket.",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "bus",
+   "text": "A bus ticket.",
+   "cap": [
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "ride",
+   "text": "Over the hill. Down to the sea.",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "there",
+   "text": "And there they were. The statues.",
+   "cap": [
+    4,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "vac",
+   "text": "On vacation.",
+   "cap": [
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "yrs",
+   "text": "They stood still for four hundred years. So the pigeons booked them a beach.",
+   "cap": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "flop",
+   "text": "The captain does belly flops.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "ring",
+   "text": "The horse has a floatie.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "prob",
+   "text": "But when the music played, nobody danced.",
+   "cap": [
+    5,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "forgot",
+   "text": "They stood still so long, they forgot how to wiggle.",
+   "cap": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "why",
+   "text": "So that's why the pigeons picked me.",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "teach",
+   "text": "First, the nose. Then, the foot.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "cap",
+   "text": "Like this?",
+   "cap": [
+    2
+   ],
+   "gap": 0.12,
+   "voice": "captain"
+  },
+  {
+   "id": "every",
+   "text": "Then, everything.",
+   "cap": [
+    2
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "now",
+   "text": "Now they come home every Sunday, and the whole square wiggles.",
+   "cap": [
+    3,
+    3,
+    5
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "then",
+   "text": "But today, the pigeons handed me a note.",
+   "cap": [
+    2,
+    3,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "note",
+   "text": "They want a vacation too.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "coo",
+   "text": "Coo.",
+   "cap": [
+    1
+   ],
+   "gap": 1.9,
+   "voice": "mayor"
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "plaza"
+  ],
+  [
+   "turn",
+   0,
+   "still"
+  ],
+  [
+   "gone",
+   0,
+   "plaza"
+  ],
+  [
+   "tick",
+   0,
+   "still"
+  ],
+  [
+   "ride",
+   0,
+   "plaza"
+  ],
+  [
+   "there",
+   4,
+   "pan"
+  ],
+  [
+   "prob",
+   0,
+   "still"
+  ],
+  [
+   "teach",
+   0,
+   "pan"
+  ],
+  [
+   "then",
+   0,
+   "plaza"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   0,
+   0,
+   "pops",
+   0.7
+  ],
+  [
+   "rule",
+   7,
+   0,
+   "poof",
+   1
+  ],
+  [
+   "flour",
+   1,
+   0,
+   "poof",
+   1.2
+  ],
+  [
+   "flour",
+   7,
+   0,
+   "crickets",
+   0.5
+  ],
+  [
+   "bak",
+   1,
+   0,
+   "ding",
+   0.7
+  ],
+  [
+   "gran",
+   2,
+   0,
+   "boing_hi",
+   0.6
+  ],
+  [
+   "gran",
+   4,
+   0.1,
+   "snore",
+   1
+  ],
+  [
+   "gran",
+   7,
+   0,
+   "shimmer",
+   0.8
+  ],
+  [
+   "horse",
+   1,
+   0,
+   "neigh",
+   1
+  ],
+  [
+   "horse",
+   4,
+   0,
+   "boing",
+   0.7
+  ],
+  [
+   "pig",
+   2,
+   0.1,
+   "boing_hi",
+   0.5
+  ],
+  [
+   "pig",
+   5,
+   0,
+   "coo",
+   1
+  ],
+  [
+   "pig",
+   6,
+   0,
+   "scribble",
+   1
+  ],
+  [
+   "where",
+   1,
+   0,
+   "tiptoe",
+   0.6
+  ],
+  [
+   "where",
+   6,
+   0,
+   "wind",
+   0.7
+  ],
+  [
+   "til",
+   1,
+   0,
+   "boing",
+   0.9
+  ],
+  [
+   "til",
+   4,
+   0,
+   "pops",
+   0.8
+  ],
+  [
+   "bed",
+   2,
+   0,
+   "boing",
+   0.9
+  ],
+  [
+   "bed",
+   5,
+   0,
+   "boing_hi",
+   0.8
+  ],
+  [
+   "turn",
+   1,
+   0,
+   "poof",
+   1.2
+  ],
+  [
+   "turn",
+   4,
+   0,
+   "thud",
+   0.7
+  ],
+  [
+   "m1",
+   0,
+   0,
+   "tick",
+   0.8
+  ],
+  [
+   "m1",
+   4,
+   0,
+   "boing_hi",
+   0.6
+  ],
+  [
+   "m2",
+   0,
+   0,
+   "tick",
+   0.8
+  ],
+  [
+   "m2",
+   4,
+   0,
+   "pops",
+   0.9
+  ],
+  [
+   "m3",
+   0,
+   0,
+   "tick",
+   0.8
+  ],
+  [
+   "m3",
+   3,
+   0,
+   "jingle",
+   1.1
+  ],
+  [
+   "gone",
+   0,
+   -0.05,
+   "zip",
+   1.2
+  ],
+  [
+   "gone",
+   2,
+   0,
+   "poof",
+   1.1
+  ],
+  [
+   "tick",
+   2,
+   0,
+   "whistle",
+   1
+  ],
+  [
+   "tick",
+   6,
+   0,
+   "pages",
+   0.9
+  ],
+  [
+   "bus",
+   1,
+   0,
+   "ding",
+   0.8
+  ],
+  [
+   "ride",
+   0,
+   0,
+   "honk",
+   0.8
+  ],
+  [
+   "ride",
+   3,
+   0,
+   "slide_down",
+   0.6
+  ],
+  [
+   "there",
+   3,
+   0,
+   "riser",
+   0.5
+  ],
+  [
+   "there",
+   5,
+   0,
+   "boom",
+   0.7
+  ],
+  [
+   "vac",
+   1,
+   0,
+   "shimmer",
+   0.9
+  ],
+  [
+   "yrs",
+   1,
+   0,
+   "grind",
+   0.8
+  ],
+  [
+   "yrs",
+   5,
+   0,
+   "wind",
+   0.5
+  ],
+  [
+   "yrs",
+   9,
+   0,
+   "coo",
+   1
+  ],
+  [
+   "yrs",
+   13,
+   0,
+   "ding",
+   0.8
+  ],
+  [
+   "flop",
+   1,
+   0,
+   "slide_up",
+   0.7
+  ],
+  [
+   "flop",
+   4,
+   0.05,
+   "splash",
+   1.4
+  ],
+  [
+   "flop",
+   4,
+   0.05,
+   "boom",
+   0.8
+  ],
+  [
+   "ring",
+   1,
+   0,
+   "neigh",
+   0.8
+  ],
+  [
+   "ring",
+   4,
+   0,
+   "boing",
+   0.7
+  ],
+  [
+   "prob",
+   4,
+   0,
+   "tape",
+   0.8
+  ],
+  [
+   "prob",
+   6,
+   0,
+   "crickets",
+   0.8
+  ],
+  [
+   "forgot",
+   2,
+   0,
+   "grind",
+   0.8
+  ],
+  [
+   "forgot",
+   9,
+   0,
+   "creak",
+   0.7
+  ],
+  [
+   "why",
+   4,
+   0,
+   "coo",
+   0.9
+  ],
+  [
+   "why",
+   6,
+   0,
+   "sting",
+   0.7
+  ],
+  [
+   "teach",
+   2,
+   0,
+   "boing_hi",
+   0.8
+  ],
+  [
+   "teach",
+   5,
+   0,
+   "pops",
+   0.8
+  ],
+  [
+   "cap",
+   1,
+   0,
+   "grind",
+   1
+  ],
+  [
+   "every",
+   1,
+   0,
+   "pops",
+   0.9
+  ],
+  [
+   "every",
+   1,
+   0.3,
+   "boing",
+   0.9
+  ],
+  [
+   "now",
+   2,
+   0,
+   "honk",
+   0.7
+  ],
+  [
+   "now",
+   9,
+   0,
+   "pops",
+   0.8
+  ],
+  [
+   "now",
+   10,
+   0,
+   "laugh",
+   0.6
+  ],
+  [
+   "then",
+   3,
+   0,
+   "coo",
+   0.9
+  ],
+  [
+   "then",
+   7,
+   0,
+   "pages",
+   0.9
+  ],
+  [
+   "note",
+   3,
+   0,
+   "shimmer",
+   0.7
+  ],
+  [
+   "coo",
+   0,
+   0.3,
+   "coo",
+   1.1
+  ],
+  [
+   "coo",
+   0,
+   0.9,
+   "boing",
+   0.5
+  ],
+  [
+   "coo",
+   0,
+   1.4,
+   "coo",
+   1
+  ]
+ ],
+ "mute": [
+  [
+   "m3",
+   2,
+   0.1,
+   "m3",
+   2,
+   0.45
+  ],
+  [
+   "bus",
+   0,
+   -0.28,
+   "bus",
+   0,
+   -0.02
+  ],
+  [
+   "coo",
+   0,
+   -0.3,
+   "coo",
+   0,
+   0.35
+  ]
+ ]
+}

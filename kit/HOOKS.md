@@ -33,7 +33,16 @@
 - YouTube rules: no new kids' rule found. A Dec 26 article repeats that whole channels are judged and that near-identical templates can lose monetisation.
 - Our channel, about 26 hours after upload: egg 3 views, money 1, shadow 0. Far too few to compare.
 
+## Trend check 5, Dec 29 2026 (midday)
+- First tracked channel (48 uploads, vidIQ list): the illegal-rule comedy is still far ahead (1.16M, 1:06), then the call from your older self (462K, 0:56), the vanished sea (409K, 0:52), a Christmas one (312K, 1:04) and two rich-side / hidden-city ones (about 290K to 300K, 0:57 to 1:05). Its new multi-part and 2-minute uploads sit at 10K to 71K. Ones about a personal failing ("I forgot to...", "I got zero") are common but only do well when the rule itself is funny.
+- Second tracked channel (48 uploads): the town posing as one giant chameleon holds at 4.1M (2:12), the "I'm leaving" one at 2.4M. New ones: a job paying one dollar per nail 169K, cutting giants' hair 101K in two days. "The whole town does one silly job" keeps getting steady views.
+- A fan site's all-time list is full of "touching the ground is forbidden" style rules (10M to 31M): one simple thing you must not do. That suits "you can't move", used for the statue episode.
+- YouTube rules: the policy update page (stored copy, read today) shows nothing new on kids' or inauthentic content since October 2026.
+- Our channel: 4 videos, all still public. Egg 3 views, money 1, shadow 0, ocean 0 (about 7 hours old). Too few to compare.
+
 ## Hook log
+- statue, chosen hook: "In this town, we take turns being the statue." Others: "In this town, the horse statue is two dads."; "In this town, if you wiggle, the pigeons write it down."; "In this town, Grandma is the best statue we ever had."; "In this town, our statues went missing, so now it's us."
+- statue, titles not used: "In this town, you can't move… and my nose itches"; "In this town, the pigeons gave me a ticket… a bus ticket"; "In this town, our statues left… and I found out where they went"; "In this town, it's my turn to be the statue". Views: not known yet.
 - ocean, chosen hook: "In this town, we have to flatten the ocean." Others: "In this town, the goat does the corners of the sea."; "In this town, our ocean isn't wet."; "In this town, one wrinkle means we start over."; "In this town, my wrinkle ran away."
 - ocean, titles not used: "In this town, everybody irons the sea… and nobody knows why"; "In this town, the ocean has a tag… and I read it"; "In this town, our ocean isn't wet… and I found out why"; "In this town, the ocean stood up". Views: not known yet.
 - gravity, chosen hook: "In this town, gravity takes a lunch break." Others: "In this town, everything goes up at noon."; "In this town, my dog is a balloon until twelve ten."; "In this town, Grandma naps on the ceiling."; "In this town, I'm the only kid who can't float."
@@ -66,7 +75,7 @@ Write 5 hooks and 5 titles for each episode, score them for clear / strange / pe
 - [ ] **Left-handed Tuesday.** On Tuesdays everything runs backwards and everyone acts normal. I'm the only one who notices. Reveal: the town is a wind-up toy. End: a huge hand reaches for the key.
 - [x] USED **The quiet pet.** Every family gets an egg nobody may open. Mine is snoring. Reveal: the eggs are baby moons, and the old moon is retiring. End: mine hatches in the daytime.
 - [ ] **Names wear out.** Say a name too often and it fades. Mine is nearly gone. Reveal: a librarian keeps faded names as fireflies. End: my dog says my name.
-- [ ] **Statue shift.** The statues swap places with one person each night. Everybody blames pigeons. Reveal: the statues are on holiday, and the pigeons run the desk. End: a pigeon hands me a schedule.
+- [x] USED **Statue shift.** Rewritten: people take turns being the statue. Reveal: the real statues are on vacation, booked by the pigeons. End: now the pigeons want a vacation, so the town has to coo.
 - [ ] **Echo mail.** Whatever you shout comes back a day later with an answer. Mine has started asking questions first. Reveal: a shy giant lives in the canyon and has practised talking for years. End: it asks to borrow a really big cup of sugar.
 - [x] USED **Stairs count you.** Every staircase counts you out loud, and counts one extra for me. Reveal: a tiny frog in a bathrobe lives in my hair. End: "Nineteen." The cousins came.
 - [ ] **Puddles have a schedule.** Every puddle is a stop on a hidden subway, and ours is always late. Reveal: the driver is a very polite octopus who never learned to read the map. End: he hands me the hat and goes on lunch.
@@ -79,3 +88,5 @@ Write 5 hooks and 5 titles for each episode, score them for clear / strange / pe
 - [x] USED **Flatten the ocean.** (new idea) The whole town rolls the sea flat every night. Reveal: it is a whale's dress and the islands are buttons. End: "Now a silly one!"
 - [ ] **The echo is shy.** The town hall bell never makes a sound; the ring turns up later, in somebody's lunchbox. Mine has had it for a week. Reveal: the ring is afraid of heights. End: we build it a very short tower, and now the clock is jealous.
 - [ ] **We all hold the rope.** The whole town takes turns holding one long rope that goes up into the fog, and nobody may let go. My turn is on my birthday. Reveal: at the other end is another town, holding on for us. End: both towns say "you can let go now" at the same time.
+- [ ] **The last slice.** In this town nobody may take the last slice of anything, so every fridge holds four hundred last slices. Mine started stacking up. Reveal: the slices are being saved for one guest who RSVP'd a hundred years ago and is stuck in the revolving door. End: he only came for the napkins.
+- [ ] **Elevator weather.** Every floor of our one tall building has its own season, and I live on the floor between two of them. Reveal: the seasons are four roommates who split up over the thermostat. End: a fifth season knocks and asks if there is a room.
