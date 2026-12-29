@@ -78,6 +78,31 @@ def score(m,a,z):
             x=mel[k%16]
             if x is not None:put(b,t,pluck(60+key+x),.3)
             k+=1;t+=q/2
+    if m=='float':  # lilting 6/8 marimba that keeps rising, with an airy pad and a soft whistle
+        k=0;t=a;P=[0,5,-3,7];mel=[0,4,7,12,11,7,9,7,4,5,None,7,2,5,9,14,12,9,11,7,None,7,None,None];q=60/bpm/1.5
+        while t<z:
+            c=48+key+P[(k//6)%4]-(12 if key>2 else 0);mi=P[(k//6)%4]==-3
+            if k%6==0:put(b,t,ep(c-(0 if c<44 else 12),q*4),.4);put(b,t,kick(),.2);[put(b,t,ep(c+12+x,q*6,.006),.06) for x in(0,3 if mi else 4,7)]
+            put(b,t,pluck(c+12+[0,7,12,3 if mi else 4,12,7][k%6]),.17)
+            if k%6==3:put(b,t,snap,.1)
+            x=mel[k%24]
+            if x is not None:put(b,t,pluck(72+key-12+x),.26);put(b,t,ep(72+key+x,q*1.6,.01),.07)
+            put(b,t,hat,.03 if k%3 else .07);k+=1;t+=q
+    if m=='hush':   # wide empty air: slow open fifths and one worried plink
+        k=0;t=a;q=60/bpm
+        while t<z:
+            if k%8==0:[put(b,t,ep(36+key+x-(k//8%2)*2,q*4,.008),.3) for x in(0,7,12)]
+            if k%4 in(1,2):put(b,t,bell(72+key+[3,2,0,7][(k//4)%4]),.13)
+            if k%8==6:put(b,t,kick(),.2)
+            k+=1;t+=q/2
+    if m=='cellar': # sneaky office tango on low plucks
+        k=0;t=a;q=60/bpm*.8;w=[0,None,None,7,0,None,7,None,-4,None,None,3,-5,None,2,None];mel=[None,12,None,15,14,None,12,None,None,11,None,12,7,None,None,None]
+        while t<z:
+            if w[k%16] is not None:put(b,t,ep(36+key+w[k%16],q*.7),.5);put(b,t,pluck(48+key+w[k%16]),.2)
+            x=mel[k%16]
+            if x is not None:put(b,t,pluck(60+key+x),.24)
+            if k%4==2:put(b,t,snap,.15)
+            put(b,t,hat,.06);k+=1;t+=q/2
     if m=='gold':return score('day',a,z)
     if m=='teal':   # cool walking bass, finger snaps, vibraphone
         k=0;t=a;w=[0,3,5,6,7,6,5,3,0,3,7,10,8,7,5,2];q=60/(bpm*1.05)
@@ -116,6 +141,10 @@ FX=dict(sneeze=lambda:np.concatenate([slide(420,900,.28)*.25,noise(.3,900,7000,1
  growl=lambda:np.tanh(3*np.sin(2*np.pi*np.cumsum(62+9*np.sin(2*np.pi*23*T(1)))/SR))*np.hanning(SR)*.5,sting=lambda:cat([sum(pluck(m) for m in(72,73,78))],.1,.6),tape=lambda:slide(900,140,.35)*.5+noise(.35,800,4000,6)*.4,
  cork=lambda:np.concatenate([slide(240,520,.05),pop(700)*1.4]),steps_up=lambda:cat([pop(320+110*i) for i in range(5)],.13),laugh=lambda:cat([boing(330-15*i,.14) for i in range(5)],.14),knock=lambda:cat([noise(.08,150,900,40)*3]*3,.17),
  phone=lambda:cat([np.sin(2*np.pi*q*T(.09))*np.exp(-T(.09)*14) for q in(1319,1568)],.1,.6),alarm=lambda:cat([slide(600,900,.25) for _ in range(3)],.28,.5),splash=lambda:noise(.6,500,6000,7),glitch=lambda:cat([slide(r.uniform(200,1500),r.uniform(200,1500),.05) for _ in range(7)],.05,.5))
+FX.update(bong=lambda:np.pad(sum(np.sin(2*np.pi*q*T(1.8))*np.exp(-T(1.8)*w)/(i+1) for i,(q,w) in enumerate(((196,2),(392,3),(587,4),(988,6)))),(0,0))*.9,
+ moo=lambda:np.tanh(2*(slide(150,118,.9)+.5*slide(300,236,.9)+.3*slide(452,350,.9)))*np.hanning(int(.9*SR))*.6,lift=lambda:slide(180,760,.8)*np.hanning(int(.8*SR))*.8+noise(.8,700,5000)*np.hanning(int(.8*SR))*.25,
+ bloop=lambda:cat([slide(260,560,.1),slide(200,480,.12)],.15,.9),splat=lambda:noise(.2,200,2500,18)*1.2+np.pad(kick()[:int(.2*SR)],(0,0))*.6,snore=lambda:np.concatenate([np.tanh(3*slide(70,95,.5))*(.5+.5*np.sin(2*np.pi*26*T(.5)))*np.hanning(int(.5*SR))*.5,slide(500,900,.45)*np.hanning(int(.45*SR))*.3]),
+ tick=lambda:cat([clickk[0]*3,clickk[1]*3],.25),stomp=lambda:cat([kick()*1.2]*3,.42),crunch=lambda:cat([noise(.06,800,6000,40)*1.8 for _ in range(5)],.055))
 for i,c in enumerate(SH[1:]):put(fx,c-.1,wh(.22),.2+.14*(i%2))
 for i,k,o,nm,g_ in S['sfx']:put(fx,at(i,k,o),FX[nm](),g_)
 rms=lambda x:np.sqrt(np.mean(x[np.abs(x)>1e-3]**2))

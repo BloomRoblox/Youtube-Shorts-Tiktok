@@ -1,0 +1,680 @@
+{
+ "title": "In this town, gravity takes a lunch break… and on Friday it was late 😳 #shorts #roblox",
+ "key": 4,
+ "bpm": 96,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, gravity takes a lunch break.",
+   "cap": [
+    4,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "noon",
+   "text": "Every day at noon, everything goes up. For ten minutes.",
+   "cap": [
+    4,
+    3,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "pan",
+   "text": "The baker flips a pancake at noon. It lands at twelve ten.",
+   "cap": [
+    5,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "gran",
+   "text": "My grandma naps on the ceiling.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "soup",
+   "text": "And Friday is soup day.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "me",
+   "text": "Everybody loves it. Except me.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "boots",
+   "text": "My mom makes me wear the boots.",
+   "cap": [
+    4,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "lbs",
+   "text": "Forty pounds each.",
+   "cap": [
+    3
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "walk",
+   "text": "So I stay down here. And walk my dog.",
+   "cap": [
+    5,
+    4
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "fri",
+   "text": "Then on Friday, twelve ten came. And nobody came down.",
+   "cap": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "wait",
+   "text": "Twelve eleven. Twelve twenty. Even the soup got worried.",
+   "cap": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "only",
+   "text": "Somebody had to go find gravity. And only one person was still on the ground.",
+   "cap": [
+    4,
+    2,
+    4,
+    5
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "door",
+   "text": "Under the clock, I found a little door.",
+   "cap": [
+    3,
+    3,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "sign",
+   "text": "It said, gravity. Back at twelve ten.",
+   "cap": [
+    2,
+    1,
+    2,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "doug",
+   "text": "And inside, was Doug.",
+   "cap": [
+    2,
+    2
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "is",
+   "text": "Doug is gravity. He holds everything down. By hand.",
+   "cap": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "every",
+   "text": "Every house. Every cow. Every spoon.",
+   "cap": [
+    2,
+    2,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "late",
+   "text": "I said, Doug, you're late.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "sand",
+   "text": "My sandwich won't stay down.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.2,
+   "voice": "doug",
+   "color": "#7dffe6"
+  },
+  {
+   "id": "goes",
+   "text": "Because every time he lets go, the sandwich floats away.",
+   "cap": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "yrs",
+   "text": "He hasn't had lunch in nine million years.",
+   "cap": [
+    4,
+    1,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "held",
+   "text": "So I held it for him.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "bite",
+   "text": "He took one bite. He cried.",
+   "cap": [
+    4,
+    2
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "home",
+   "text": "Then he grabbed the strings, and pulled everybody home.",
+   "cap": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "job",
+   "text": "So now I work there. I hold the sandwich.",
+   "cap": [
+    5,
+    4
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "off",
+   "text": "And on my day off, I float too.",
+   "cap": [
+    5,
+    3
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "told",
+   "text": "But today, somebody told Doug about weekends.",
+   "cap": [
+    2,
+    3,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "what",
+   "text": "Two whole days?",
+   "cap": [
+    3
+   ],
+   "gap": 0.4,
+   "voice": "doug",
+   "color": "#7dffe6"
+  },
+  {
+   "id": "end",
+   "text": "Everybody. Get the boots.",
+   "cap": [
+    1,
+    3
+   ],
+   "gap": 0.7
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "float"
+  ],
+  [
+   "fri",
+   0,
+   "hush"
+  ],
+  [
+   "doug",
+   2,
+   "cellar"
+  ],
+  [
+   "held",
+   0,
+   "float"
+  ],
+  [
+   "told",
+   0,
+   "cellar"
+  ],
+  [
+   "end",
+   1,
+   "float"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   0,
+   0,
+   "lift",
+   1
+  ],
+  [
+   "rule",
+   4,
+   0,
+   "bong",
+   1
+  ],
+  [
+   "noon",
+   4,
+   0,
+   "moo",
+   1
+  ],
+  [
+   "noon",
+   7,
+   0,
+   "boing_hi",
+   0.6
+  ],
+  [
+   "pan",
+   2,
+   0,
+   "pop",
+   1
+  ],
+  [
+   "pan",
+   9,
+   -0.1,
+   "splat",
+   1
+  ],
+  [
+   "gran",
+   2,
+   0,
+   "snore",
+   0.9
+  ],
+  [
+   "soup",
+   3,
+   0,
+   "bloop",
+   1
+  ],
+  [
+   "me",
+   0,
+   0,
+   "laugh",
+   0.6
+  ],
+  [
+   "me",
+   3,
+   0,
+   "tape",
+   0.6
+  ],
+  [
+   "boots",
+   4,
+   0,
+   "thud",
+   1
+  ],
+  [
+   "boots",
+   6,
+   0,
+   "thud",
+   1
+  ],
+  [
+   "lbs",
+   0,
+   0,
+   "boom",
+   0.8
+  ],
+  [
+   "walk",
+   5,
+   0,
+   "bark",
+   0.8
+  ],
+  [
+   "fri",
+   3,
+   0,
+   "bong",
+   1
+  ],
+  [
+   "fri",
+   7,
+   0,
+   "wind",
+   0.7
+  ],
+  [
+   "wait",
+   0,
+   0,
+   "tick",
+   0.9
+  ],
+  [
+   "wait",
+   2,
+   0,
+   "tick",
+   0.9
+  ],
+  [
+   "wait",
+   5,
+   0,
+   "bloop",
+   1
+  ],
+  [
+   "only",
+   0,
+   0,
+   "wind",
+   0.4
+  ],
+  [
+   "only",
+   6,
+   0,
+   "pops",
+   0.7
+  ],
+  [
+   "door",
+   0,
+   0,
+   "stomp",
+   0.9
+  ],
+  [
+   "sign",
+   2,
+   0,
+   "ding",
+   0.6
+  ],
+  [
+   "doug",
+   0,
+   -0.1,
+   "creak",
+   1
+  ],
+  [
+   "doug",
+   2,
+   0,
+   "boing",
+   0.9
+  ],
+  [
+   "is",
+   3,
+   0,
+   "yank",
+   0.6
+  ],
+  [
+   "is",
+   6,
+   0,
+   "pops",
+   0.6
+  ],
+  [
+   "every",
+   0,
+   0,
+   "thud",
+   0.8
+  ],
+  [
+   "every",
+   2,
+   0,
+   "moo",
+   0.8
+  ],
+  [
+   "every",
+   4,
+   0,
+   "clink",
+   0.9
+  ],
+  [
+   "late",
+   2,
+   0,
+   "knock",
+   0.6
+  ],
+  [
+   "goes",
+   3,
+   0,
+   "pop",
+   0.9
+  ],
+  [
+   "goes",
+   7,
+   0,
+   "lift",
+   0.9
+  ],
+  [
+   "yrs",
+   5,
+   0,
+   "pages",
+   0.7
+  ],
+  [
+   "held",
+   2,
+   0,
+   "stomp",
+   0.8
+  ],
+  [
+   "bite",
+   2,
+   0,
+   "crunch",
+   1.1
+  ],
+  [
+   "bite",
+   5,
+   0,
+   "yawn",
+   0.4
+  ],
+  [
+   "home",
+   4,
+   0,
+   "yank",
+   0.8
+  ],
+  [
+   "home",
+   7,
+   0,
+   "pops",
+   0.9
+  ],
+  [
+   "job",
+   0,
+   0,
+   "ding",
+   0.8
+  ],
+  [
+   "off",
+   5,
+   0,
+   "lift",
+   0.8
+  ],
+  [
+   "off",
+   6,
+   0.2,
+   "bark",
+   0.6
+  ],
+  [
+   "told",
+   5,
+   0,
+   "pages",
+   0.6
+  ],
+  [
+   "what",
+   1,
+   0,
+   "shimmer",
+   0.8
+  ],
+  [
+   "end",
+   0,
+   0,
+   "sting",
+   0.9
+  ],
+  [
+   "end",
+   1,
+   0,
+   "lift",
+   1
+  ],
+  [
+   "end",
+   3,
+   0.1,
+   "moo",
+   0.9
+  ]
+ ],
+ "mute": [
+  [
+   "me",
+   2,
+   0.45,
+   "boots",
+   0,
+   0
+  ],
+  [
+   "doug",
+   1,
+   0.3,
+   "doug",
+   2,
+   0
+  ],
+  [
+   "what",
+   0,
+   0,
+   "end",
+   1,
+   0
+  ]
+ ]
+}

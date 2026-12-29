@@ -18,7 +18,17 @@
 - YouTube rules: no new kids' rule found. Inauthentic-content checks reportedly look at the whole channel, so episodes must keep looking different. Third-party blog, not checked with YouTube.
 - Our channel at about 1 PM ET: the connector still shows 0 views on all three public episodes (4 to 11 hours old; the numbers may lag).
 
+## Trend check 3, Dec 28 2026 (evening)
+- A second channel posting this format (48 uploads, all Shorts, view counts read off a stats site): "we are all pretending to be one giant..." reached 3.5M in 3 days, and a fourth-wall one ("no stop, I don't wanna do this anymore") 2.4M. Next come "sleeping giant" chores at 343K. Its themes are one huge silly picture you get in a second: everybody lives on, cleans or feeds something enormous.
+- Its videos run about 2 minutes, so length alone is not the reason for success. Most of its uploads sit at 30K to 120K. We stay at 45-65 s, where the first tracked channel does best.
+- First tracked channel: the top list is unchanged (illegal-rule comedy 978K). Its Christmas stories mostly got 35K to 80K, so seasonal is no shortcut.
+- Take-away: start with the whole town doing one absurd physical thing, seen at a glance.
+- YouTube rules: no new kids' rule found. The July 2026 policy says template videos with little variation, and distressing videos made to chase views, cannot earn money.
+- Our channel: views could not be read this run (the connector's daily YouTube quota was used up until midnight Pacific).
+
 ## Hook log
+- gravity, chosen hook: "In this town, gravity takes a lunch break." Others: "In this town, everything goes up at noon."; "In this town, my dog is a balloon until twelve ten."; "In this town, Grandma naps on the ceiling."; "In this town, I'm the only kid who can't float."
+- gravity, titles not used: "In this town, gravity takes a lunch break… and I'm the only one stuck on the ground"; "In this town, everyone floats at noon… except me"; "In this town, gravity is a guy named Doug"; "In this town, gravity is late… and somebody has to go get him". Views: not known yet.
 - stairs, chosen hook: "In this town, the stairs count you." Others: "In this town, stairs can count. Mine can't."; "In this town, nobody walks upstairs alone."; "I live alone. My stairs disagree."; "In this town, the stairs told on my brother."
 - stairs, titles not used: "In this town, my stairs say there are two of me"; "In this town, the stairs talk… and they know who's in my hair"; "In this town, stairs count out loud… mine said nineteen"; "In this town, you can't sneak past the stairs". Views: not known yet.
 - yawn, chosen hook: "In this town, it's illegal to yawn." Others: "In this town, the police check your mouth."; "In this town, if you yawn, you have to honk."; "In this town, the sky is pink, and nobody says why."; "In this town, bedtime stories are banned."
@@ -54,3 +64,6 @@ Write 5 hooks and 5 titles for each episode, score them for clear / strange / pe
 - [ ] **Applause pays the light bill.** The streetlights only work if someone claps. Ours are flickering. Reveal: the lamps are retired fireflies who used to be on stage. End: one lamp starts to boo.
 - [ ] **Clouds need parking.** Every cloud has to park by sunset, and ours keeps getting tickets. Reveal: the parking officer is a kite who misses being flown. End: a thunderstorm asks for a really big spot.
 - [ ] **The town photo changes.** Everyone is in the big town photo on the wall, and each day we all stand a bit closer to the edge. Reveal: a shy girl painted in the corner has been asking everyone to scoot over so she fits. End: today the photo is taking a picture of us.
+- [x] USED **Gravity's lunch break.** (new idea) Everything floats from 12:00 to 12:10, except the girl in 40-pound boots. Reveal: gravity is Doug, who holds every string by hand, and his sandwich floats off whenever he lets go. End: Doug finds out about weekends.
+- [ ] **Colors have shifts.** Every color works certain hours, and blue called in sick. Reveal: blue is hiding in my grandpa's one blue sock because the sky is too much pressure. End: green asks blue to cover for it, and the grass turns.
+- [ ] **The town is folded at night.** Every evening somebody folds the whole town up like a map, and I keep waking up in the crease next to the zoo. Reveal: a very sleepy traveller is using us to find his way home and holds us upside down. End: he asks us for directions.

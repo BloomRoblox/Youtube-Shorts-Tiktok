@@ -33,3 +33,5 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - Added with stairs: moods rag (climbing piano) and creep (ticking clock), voice stairs, sounds sneeze / croak / creak / steps. In ep/stairs/shots.js the DY table slides the camera down per shot, which lifts a face above the caption without redoing the shot.
 - Hide a clue in plain sight from the first shots (Nia's hair clip is a lit window). It gives people a reason to rewatch and comment.
 - Keep warm point lights at least 6 units from hair and faces, or they burn to pink.
+- Added with gravity: moods float (rising 6/8 marimba), hush (wide empty air) and cellar (sneaky office tango), voice doug, sounds bong / moo / lift / bloop / splat / snore / tick / stomp / crunch. In ep/gravity/shots.js `sign` shrinks its own text to fit, `rope` draws a line between two points, and `wrap` + `drift` make anything float.
+- Indoor ceilings must not cast shadows, or the whole room goes brown.

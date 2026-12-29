@@ -7,6 +7,7 @@
 | 2026-12-28 | egg | Every family gets one egg, nobody knows what's inside | The eggs are baby moons hired to replace a sleepy moon; the family's potato takes the job | An egg arrives from the sun: "Hide the potatoes." | https://www.youtube.com/watch?v=w604XJ-o9iA (uploaded by the owner) | PUBLIC |
 | 2026-12-28 | yawn | Yawning is illegal; if you feel one coming, honk | The town is inside a zoo hippo named Gerald: pink sky = mouth, white mountains = teeth, minty snow = toothbrush foam | Gerald has the dentist. "Everybody. Act like teeth." Then Otis yawns again (loops to line one) | videos/yawn-illegal.mp4 | SENT |
 | 2026-12-28 | stairs | The stairs count everyone out loud, and always count one extra for Nia | A tiny frog in a bathrobe lives in her hair; the stairs count so nobody little gets missed | The stairs say "Nineteen": his cousins moved in | videos/stairs-count.mp4 | SENT |
+| 2026-12-28 | gravity | Gravity takes a lunch break every day at noon, and everything floats for ten minutes | Gravity is Doug, a four-armed office worker who holds every string by hand; his sandwich floats away each time he lets go, so he has never had lunch | Somebody tells Doug about weekends: "Everybody. Get the boots." | videos/gravity-lunch.mp4 | SENT |
 
 Status: READY (made, Windsor posts it next), PUBLIC, SENT (the owner uploads it by hand, never auto-publish), HOLD (needs the owner's yes).
 
@@ -29,3 +30,7 @@ Upload details for yawn
 Upload details for stairs
 - Title: In this town, the stairs count you… and they always count one extra 😳 #shorts #roblox
 - Description: She walks up alone. The stairs say two. Did you spot the clue in her hair before they told her? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for gravity
+- Title: In this town, gravity takes a lunch break… and on Friday it was late 😳 #shorts #roblox
+- Description: Every day at noon, the whole town floats. Everyone except the girl in the 40-pound boots. What would you do with ten minutes of no gravity? An original animated story made with AI. Not affiliated with Roblox.
