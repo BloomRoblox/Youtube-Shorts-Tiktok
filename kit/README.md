@@ -35,3 +35,6 @@ Voices: narrator (198 Hz, matches the trend), deep, mayor, squeaky, granny, kid.
 - Keep warm point lights at least 6 units from hair and faces, or they burn to pink.
 - Added with gravity: moods float (rising 6/8 marimba), hush (wide empty air) and cellar (sneaky office tango), voice doug, sounds bong / moo / lift / bloop / splat / snore / tick / stomp / crunch. In ep/gravity/shots.js `sign` shrinks its own text to fit, `rope` draws a line between two points, and `wrap` + `drift` make anything float.
 - Indoor ceilings must not cast shadows, or the whole room goes brown.
+- Added with ocean: moods shanty (squeezebox), abyss (deep chimes) and grand (little brass parade), voices brenda / crab, sounds giggle / hic / shutter / roll / zip / vac / bleat / whale. In ep/ocean/shots.js `sea(s, f)` is a cloth surface shaped by any height function, and `bmp` / `fold` make bumps and waves.
+- To lift a joke above the caption, lower the point the camera looks at by 1 to 2 units. That fixed most of the hidden props here.
+- White shapes, not dark ones, for laughing eyes on a dark character.

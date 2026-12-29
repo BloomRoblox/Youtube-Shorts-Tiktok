@@ -26,7 +26,16 @@
 - YouTube rules: no new kids' rule found. The July 2026 policy says template videos with little variation, and distressing videos made to chase views, cannot earn money.
 - Our channel: views could not be read this run (the connector's daily YouTube quota was used up until midnight Pacific).
 
+## Trend check 4, Dec 29 2026 (early morning)
+- Second tracked channel (48 uploads, vidIQ list): "giant chameleon" reached 4.1M in 4 days, "I'm leaving" 2.4M, "sleeping giant's hair" 348K. Most others sit at 25K to 170K, so even that channel's idea is hit or miss. Its themes are still a whole town doing one job on something enormous.
+- First tracked channel (48 uploads): the illegal-rule comedy grew to 1.16M (1:06). Next are the call from your older self (462K, 0:56), the vanished sea (409K, 0:52) and a Christmas one (312K, 1:04). Its top ones run 0:52 to 1:06.
+- A format write-up says the most-viewed videos of this kind have a median length of 77 seconds (43 to 166). Third-party, not checked.
+- YouTube rules: no new kids' rule found. A Dec 26 article repeats that whole channels are judged and that near-identical templates can lose monetisation.
+- Our channel, about 26 hours after upload: egg 3 views, money 1, shadow 0. Far too few to compare.
+
 ## Hook log
+- ocean, chosen hook: "In this town, we have to flatten the ocean." Others: "In this town, the goat does the corners of the sea."; "In this town, our ocean isn't wet."; "In this town, one wrinkle means we start over."; "In this town, my wrinkle ran away."
+- ocean, titles not used: "In this town, everybody irons the sea… and nobody knows why"; "In this town, the ocean has a tag… and I read it"; "In this town, our ocean isn't wet… and I found out why"; "In this town, the ocean stood up". Views: not known yet.
 - gravity, chosen hook: "In this town, gravity takes a lunch break." Others: "In this town, everything goes up at noon."; "In this town, my dog is a balloon until twelve ten."; "In this town, Grandma naps on the ceiling."; "In this town, I'm the only kid who can't float."
 - gravity, titles not used: "In this town, gravity takes a lunch break… and I'm the only one stuck on the ground"; "In this town, everyone floats at noon… except me"; "In this town, gravity is a guy named Doug"; "In this town, gravity is late… and somebody has to go get him". Views: not known yet.
 - stairs, chosen hook: "In this town, the stairs count you." Others: "In this town, stairs can count. Mine can't."; "In this town, nobody walks upstairs alone."; "I live alone. My stairs disagree."; "In this town, the stairs told on my brother."
@@ -67,3 +76,6 @@ Write 5 hooks and 5 titles for each episode, score them for clear / strange / pe
 - [x] USED **Gravity's lunch break.** (new idea) Everything floats from 12:00 to 12:10, except the girl in 40-pound boots. Reveal: gravity is Doug, who holds every string by hand, and his sandwich floats off whenever he lets go. End: Doug finds out about weekends.
 - [ ] **Colors have shifts.** Every color works certain hours, and blue called in sick. Reveal: blue is hiding in my grandpa's one blue sock because the sky is too much pressure. End: green asks blue to cover for it, and the grass turns.
 - [ ] **The town is folded at night.** Every evening somebody folds the whole town up like a map, and I keep waking up in the crease next to the zoo. Reveal: a very sleepy traveller is using us to find his way home and holds us upside down. End: he asks us for directions.
+- [x] USED **Flatten the ocean.** (new idea) The whole town rolls the sea flat every night. Reveal: it is a whale's dress and the islands are buttons. End: "Now a silly one!"
+- [ ] **The echo is shy.** The town hall bell never makes a sound; the ring turns up later, in somebody's lunchbox. Mine has had it for a week. Reveal: the ring is afraid of heights. End: we build it a very short tower, and now the clock is jealous.
+- [ ] **We all hold the rope.** The whole town takes turns holding one long rope that goes up into the fog, and nobody may let go. My turn is on my birthday. Reveal: at the other end is another town, holding on for us. End: both towns say "you can let go now" at the same time.

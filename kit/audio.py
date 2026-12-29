@@ -103,6 +103,36 @@ def score(m,a,z):
             if x is not None:put(b,t,pluck(60+key+x),.24)
             if k%4==2:put(b,t,snap,.15)
             put(b,t,hat,.06);k+=1;t+=q/2
+    if m=='shanty': # bouncy squeezebox hornpipe in two
+        k=0;t=a;P=[0,0,5,7,0,-3,2,7];mel=[7,9,11,12,None,7,4,7,9,12,14,12,9,None,7,None,11,12,14,16,14,11,7,9,12,None,11,9,7,None,None,None]
+        def sq(m_,d):x=T(d);return np.tanh(sum(np.sin(2*np.pi*f(m_)*h*w*x)/h for h in(1,2,3,5) for w in(1,1.006)))*np.minimum(1,x*40)*np.minimum(1,(d-x)*25)*(.8+.2*np.sin(2*np.pi*6*x))
+        while t<z:
+            c=48+key+P[(k//4)%8];mi=P[(k//4)%8] in(-3,2)
+            if k%4==0:put(b,t,ep(c-12,q*.8),.45);put(b,t,kick(),.3)
+            if k%4==2:put(b,t,ep(c-5,q*.8),.35);put(b,t,snap,.14)
+            if k%2:[put(b,t,sq(c+12+x,q*.22),.05) for x in(0,3 if mi else 4,7)]
+            x=mel[k%32]
+            if x is not None:put(b,t,sq(72+key-12+x,q*.42),.09);put(b,t,pluck(72+key+x),.08)
+            put(b,t,hat,.05);k+=1;t+=q/2
+    if m=='abyss':  # floating whole-tone chimes over a slow deep bass
+        k=0;t=a;mel=[0,4,8,None,10,6,None,2,None,8,4,None,6,None,None,None];q=60/bpm*.9
+        while t<z:
+            if k%8==0:put(b,t,ep(36+key+(k//8%2)*2,q*4,.012),.5)
+            if k%8==5:put(b,t,ep(42+key,q*1.4,.012),.25)
+            x=mel[k%16]
+            if x is not None:put(b,t,bell(60+key+x),.16);put(b,t+q*.75,bell(72+key+x),.05)
+            if k%2==0:put(b,t,clickk[1],.12)
+            k+=1;t+=q/2
+    if m=='grand':  # proud little brass parade
+        k=0;t=a;P=[0,5,7,0,9,5,2,7];mel=[7,None,7,12,None,11,12,14,16,None,14,None,12,9,None,7,9,None,12,14,None,12,11,9,7,None,11,None,12,None,None,None]
+        def br(m_,d):x=T(d);g_=np.minimum(1,x*18);return sum(np.sin(2*np.pi*f(m_)*h*x)*np.minimum(1,x*30/h)/h for h in range(1,7))*g_*np.minimum(1,(d-x)*14)
+        while t<z:
+            c=48+key+P[(k//4)%8];mi=P[(k//4)%8] in(9,2);c-=12*(P[(k//4)%8]>7)
+            if k%4==0:put(b,t,br(c-12,q*1.6),.2);put(b,t,kick(),.4);[put(b,t,br(c+12+x,q*1.8),.05) for x in(0,3 if mi else 4,7)]
+            if k%4 in(2,3):put(b,t,snap,.16)
+            x=mel[k%32]
+            if x is not None:put(b,t,br(60+key+x,q*.8),.12)
+            k+=1;t+=q/2
     if m=='gold':return score('day',a,z)
     if m=='teal':   # cool walking bass, finger snaps, vibraphone
         k=0;t=a;w=[0,3,5,6,7,6,5,3,0,3,7,10,8,7,5,2];q=60/(bpm*1.05)
@@ -145,6 +175,10 @@ FX.update(bong=lambda:np.pad(sum(np.sin(2*np.pi*q*T(1.8))*np.exp(-T(1.8)*w)/(i+1
  moo=lambda:np.tanh(2*(slide(150,118,.9)+.5*slide(300,236,.9)+.3*slide(452,350,.9)))*np.hanning(int(.9*SR))*.6,lift=lambda:slide(180,760,.8)*np.hanning(int(.8*SR))*.8+noise(.8,700,5000)*np.hanning(int(.8*SR))*.25,
  bloop=lambda:cat([slide(260,560,.1),slide(200,480,.12)],.15,.9),splat=lambda:noise(.2,200,2500,18)*1.2+np.pad(kick()[:int(.2*SR)],(0,0))*.6,snore=lambda:np.concatenate([np.tanh(3*slide(70,95,.5))*(.5+.5*np.sin(2*np.pi*26*T(.5)))*np.hanning(int(.5*SR))*.5,slide(500,900,.45)*np.hanning(int(.45*SR))*.3]),
  tick=lambda:cat([clickk[0]*3,clickk[1]*3],.25),stomp=lambda:cat([kick()*1.2]*3,.42),crunch=lambda:cat([noise(.06,800,6000,40)*1.8 for _ in range(5)],.055))
+FX.update(giggle=lambda:cat([slide(620-40*i+120*(i%2),880-60*i,.075)*np.hanning(int(.075*SR))*1.3 for i in range(8)],.095),hic=lambda:np.concatenate([slide(300,1250,.13)*.9,pop(300)]),
+ shutter=lambda:cat([noise(.035,1500,9000,70)*2.2,noise(.05,900,6000,60)*1.8],.075),roll=lambda:noise(1.0,90,520)*(.6+.4*np.sin(2*np.pi*9*T(1.0)))*np.hanning(int(1.0*SR))*2,zip=lambda:slide(240,1500,.35)*np.hanning(int(.35*SR))+wh(.35)*.6,
+ vac=lambda:(np.tanh(3*slide(105,125,1.1))*.35+noise(1.1,400,3000)*.4)*np.hanning(int(1.1*SR)),bleat=lambda:np.tanh(3*slide(430,370,.6)*(1+.8*np.sin(2*np.pi*17*T(.6))))*np.hanning(int(.6*SR))*.6,
+ whale=lambda:(np.sin(2*np.pi*np.cumsum(180+90*np.sin(np.pi*1.5*np.linspace(0,1,int(1.5*SR))))/SR)+.4*np.sin(2*np.pi*np.cumsum(362+180*np.sin(np.pi*1.5*np.linspace(0,1,int(1.5*SR))))/SR))*np.hanning(int(1.5*SR))*.8)
 for i,c in enumerate(SH[1:]):put(fx,c-.1,wh(.22),.2+.14*(i%2))
 for i,k,o,nm,g_ in S['sfx']:put(fx,at(i,k,o),FX[nm](),g_)
 rms=lambda x:np.sqrt(np.mean(x[np.abs(x)>1e-3]**2))

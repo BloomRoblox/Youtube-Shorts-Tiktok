@@ -1,0 +1,754 @@
+{
+ "title": "In this town, we flatten the ocean every night… and wrinkle nine just giggled 😳 #shorts #roblox",
+ "key": 2,
+ "bpm": 126,
+ "lines": [
+  {
+   "id": "rule",
+   "text": "In this town, we have to flatten the ocean.",
+   "cap": [
+    3,
+    4,
+    2
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "night",
+   "text": "Every night. With rolling pins.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "gramp",
+   "text": "Grandpa sits on the big waves.",
+   "cap": [
+    3,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "goat",
+   "text": "The goat does the corners.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "sun",
+   "text": "If one wrinkle is left at sunrise, we start over.",
+   "cap": [
+    3,
+    4,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "why",
+   "text": "Nobody knows why. And nobody asks why the ocean isn't wet.",
+   "cap": [
+    3,
+    3,
+    5
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "fig",
+   "text": "I'm Fig. I get wrinkle nine.",
+   "cap": [
+    2,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "gig",
+   "text": "And wrinkle nine giggles.",
+   "cap": [
+    4
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "roll",
+   "text": "I roll it. It giggles. I sit on it. It hiccups.",
+   "cap": [
+    3,
+    2,
+    4,
+    2
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "ran",
+   "text": "Last night, it ran away.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "chase",
+   "text": "So I chased it. Past the lighthouse. Past the goat.",
+   "cap": [
+    4,
+    3,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "edge",
+   "text": "All the way to the edge of the sea.",
+   "cap": [
+    5,
+    4
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "tag",
+   "text": "And the sea had a tag.",
+   "cap": [
+    4,
+    2
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "wash",
+   "text": "It said, hand wash only.",
+   "cap": [
+    2,
+    3
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "stood",
+   "text": "Then the ocean stood up.",
+   "cap": [
+    3,
+    2
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "dress",
+   "text": "It was never an ocean. It's a dress.",
+   "cap": [
+    5,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "bren",
+   "text": "It belongs to a whale named Brenda.",
+   "cap": [
+    5,
+    2
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "coll",
+   "text": "Is my collar straight?",
+   "cap": [
+    4
+   ],
+   "gap": 0.2,
+   "voice": "brenda",
+   "color": "#ffb3e6"
+  },
+  {
+   "id": "btn",
+   "text": "And the islands are buttons. We live on the third one.",
+   "cap": [
+    3,
+    2,
+    3,
+    3
+   ],
+   "gap": 0.15
+  },
+  {
+   "id": "pic",
+   "text": "Every morning, Brenda has picture day.",
+   "cap": [
+    2,
+    4
+   ],
+   "gap": 0.12
+  },
+  {
+   "id": "yrs",
+   "text": "And for two hundred years, she has giggled in every picture.",
+   "cap": [
+    5,
+    3,
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "spot",
+   "text": "Because every night, somebody tickles wrinkle nine.",
+   "cap": [
+    3,
+    2,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "me",
+   "text": "That somebody is me.",
+   "cap": [
+    4
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "down",
+   "text": "So I put down my rolling pin.",
+   "cap": [
+    4,
+    3
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "hug",
+   "text": "And I gave it a hug.",
+   "cap": [
+    4,
+    2
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "click",
+   "text": "Click.",
+   "cap": [
+    1
+   ],
+   "gap": 0.35
+  },
+  {
+   "id": "perf",
+   "text": "One perfect picture.",
+   "cap": [
+    3
+   ],
+   "gap": 0.2
+  },
+  {
+   "id": "away",
+   "text": "Everybody put away the rolling pins. Forever.",
+   "cap": [
+    3,
+    3,
+    1
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "crab",
+   "text": "Then the crab with the camera said,",
+   "cap": [
+    3,
+    4
+   ],
+   "gap": 0.1
+  },
+  {
+   "id": "silly",
+   "text": "Lovely! Now a silly one!",
+   "cap": [
+    1,
+    4
+   ],
+   "gap": 2.1,
+   "voice": "crab",
+   "color": "#ffd23f"
+  }
+ ],
+ "moods": [
+  [
+   "rule",
+   0,
+   "shanty"
+  ],
+  [
+   "ran",
+   0,
+   "abyss"
+  ],
+  [
+   "stood",
+   3,
+   "grand"
+  ],
+  [
+   "spot",
+   0,
+   "abyss"
+  ],
+  [
+   "down",
+   0,
+   "grand"
+  ],
+  [
+   "away",
+   0,
+   "shanty"
+  ]
+ ],
+ "sfx": [
+  [
+   "rule",
+   0,
+   0,
+   "roll",
+   1
+  ],
+  [
+   "rule",
+   6,
+   0,
+   "splat",
+   0.6
+  ],
+  [
+   "rule",
+   7,
+   0,
+   "wind",
+   0.5
+  ],
+  [
+   "night",
+   2,
+   0,
+   "pops",
+   0.8
+  ],
+  [
+   "gramp",
+   1,
+   0,
+   "boing",
+   0.9
+  ],
+  [
+   "gramp",
+   4,
+   0,
+   "slide_up",
+   0.6
+  ],
+  [
+   "goat",
+   1,
+   0,
+   "bleat",
+   0.9
+  ],
+  [
+   "sun",
+   2,
+   0,
+   "ding",
+   0.7
+  ],
+  [
+   "sun",
+   5,
+   0,
+   "shimmer",
+   0.6
+  ],
+  [
+   "sun",
+   8,
+   0,
+   "tape",
+   0.7
+  ],
+  [
+   "why",
+   0,
+   0,
+   "boing_hi",
+   0.6
+  ],
+  [
+   "why",
+   6,
+   0,
+   "vac",
+   0.8
+  ],
+  [
+   "fig",
+   1,
+   0,
+   "ding",
+   0.8
+  ],
+  [
+   "fig",
+   3,
+   0,
+   "pop",
+   0.9
+  ],
+  [
+   "gig",
+   3,
+   0.1,
+   "giggle",
+   1.1
+  ],
+  [
+   "roll",
+   0,
+   0,
+   "roll",
+   1
+  ],
+  [
+   "roll",
+   4,
+   0.05,
+   "giggle",
+   1.1
+  ],
+  [
+   "roll",
+   5,
+   0,
+   "thud",
+   0.9
+  ],
+  [
+   "roll",
+   10,
+   0.1,
+   "hic",
+   1.2
+  ],
+  [
+   "ran",
+   2,
+   0,
+   "zip",
+   1
+  ],
+  [
+   "ran",
+   3,
+   0.2,
+   "giggle",
+   0.8
+  ],
+  [
+   "chase",
+   0,
+   0,
+   "steps",
+   0.9
+  ],
+  [
+   "chase",
+   4,
+   0,
+   "zip",
+   0.7
+  ],
+  [
+   "chase",
+   9,
+   0,
+   "bleat",
+   0.9
+  ],
+  [
+   "edge",
+   0,
+   0,
+   "steps",
+   0.8
+  ],
+  [
+   "edge",
+   5,
+   0,
+   "crickets",
+   0.7
+  ],
+  [
+   "tag",
+   5,
+   0,
+   "pop",
+   0.9
+  ],
+  [
+   "wash",
+   2,
+   0,
+   "pages",
+   0.7
+  ],
+  [
+   "stood",
+   0,
+   0,
+   "riser",
+   0.8
+  ],
+  [
+   "stood",
+   3,
+   0,
+   "boom",
+   1
+  ],
+  [
+   "stood",
+   4,
+   0,
+   "whale",
+   1
+  ],
+  [
+   "dress",
+   5,
+   0,
+   "shimmer",
+   0.9
+  ],
+  [
+   "bren",
+   4,
+   0,
+   "whale",
+   0.8
+  ],
+  [
+   "coll",
+   1,
+   0,
+   "boing_hi",
+   0.4
+  ],
+  [
+   "btn",
+   0,
+   0,
+   "pop",
+   0.7
+  ],
+  [
+   "btn",
+   4,
+   0,
+   "slide_down",
+   0.6
+  ],
+  [
+   "btn",
+   9,
+   0,
+   "ding",
+   0.9
+  ],
+  [
+   "pic",
+   1,
+   0,
+   "tiptoe",
+   0.7
+  ],
+  [
+   "pic",
+   4,
+   0,
+   "shimmer",
+   0.8
+  ],
+  [
+   "yrs",
+   2,
+   0,
+   "shutter",
+   0.9
+  ],
+  [
+   "yrs",
+   7,
+   0,
+   "giggle",
+   1
+  ],
+  [
+   "yrs",
+   9,
+   0,
+   "shutter",
+   0.9
+  ],
+  [
+   "spot",
+   2,
+   0,
+   "roll",
+   0.8
+  ],
+  [
+   "spot",
+   4,
+   0,
+   "giggle",
+   0.8
+  ],
+  [
+   "me",
+   3,
+   0,
+   "sting",
+   0.9
+  ],
+  [
+   "down",
+   2,
+   0,
+   "thud",
+   0.8
+  ],
+  [
+   "hug",
+   5,
+   0,
+   "boing",
+   0.4
+  ],
+  [
+   "click",
+   0,
+   0,
+   "shutter",
+   1.3
+  ],
+  [
+   "perf",
+   1,
+   0,
+   "shimmer",
+   0.9
+  ],
+  [
+   "away",
+   2,
+   0,
+   "coins",
+   0.8
+  ],
+  [
+   "away",
+   6,
+   0,
+   "thud",
+   0.9
+  ],
+  [
+   "crab",
+   2,
+   0,
+   "steps",
+   0.6
+  ],
+  [
+   "silly",
+   0,
+   0,
+   "shutter",
+   0.6
+  ],
+  [
+   "silly",
+   3,
+   0,
+   "boing",
+   0.9
+  ],
+  [
+   "silly",
+   4,
+   0.6,
+   "giggle",
+   1.1
+  ],
+  [
+   "silly",
+   4,
+   1.0,
+   "whale",
+   0.9
+  ],
+  [
+   "silly",
+   4,
+   1.7,
+   "hic",
+   0.9
+  ]
+ ],
+ "mute": [
+  [
+   "ran",
+   0,
+   -0.4,
+   "ran",
+   0,
+   -0.05
+  ],
+  [
+   "me",
+   3,
+   0.35,
+   "down",
+   0,
+   0
+  ],
+  [
+   "click",
+   0,
+   -0.25,
+   "perf",
+   0,
+   0
+  ],
+  [
+   "silly",
+   0,
+   0,
+   "silly",
+   3,
+   0
+  ]
+ ]
+}

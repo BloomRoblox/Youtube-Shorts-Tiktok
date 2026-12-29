@@ -8,6 +8,7 @@
 | 2026-12-28 | yawn | Yawning is illegal; if you feel one coming, honk | The town is inside a zoo hippo named Gerald: pink sky = mouth, white mountains = teeth, minty snow = toothbrush foam | Gerald has the dentist. "Everybody. Act like teeth." Then Otis yawns again (loops to line one) | videos/yawn-illegal.mp4 | SENT |
 | 2026-12-28 | stairs | The stairs count everyone out loud, and always count one extra for Nia | A tiny frog in a bathrobe lives in her hair; the stairs count so nobody little gets missed | The stairs say "Nineteen": his cousins moved in | videos/stairs-count.mp4 | SENT |
 | 2026-12-28 | gravity | Gravity takes a lunch break every day at noon, and everything floats for ten minutes | Gravity is Doug, a four-armed office worker who holds every string by hand; his sandwich floats away each time he lets go, so he has never had lunch | Somebody tells Doug about weekends: "Everybody. Get the boots." | videos/gravity-lunch.mp4 | SENT |
+| 2026-12-29 | ocean | Everybody has to flatten the ocean every night, with rolling pins | The ocean is a polka-dot dress worn by a whale named Brenda and the islands are its buttons; she has picture day every morning and giggles because Fig tickles wrinkle nine | One perfect picture, then the crab photographer says "Now a silly one!" and every wrinkle comes back | videos/ocean-wrinkle.mp4 | READY |
 
 Status: READY (made, Windsor posts it next), PUBLIC, SENT (the owner uploads it by hand, never auto-publish), HOLD (needs the owner's yes).
 
@@ -34,3 +35,7 @@ Upload details for stairs
 Upload details for gravity
 - Title: In this town, gravity takes a lunch break… and on Friday it was late 😳 #shorts #roblox
 - Description: Every day at noon, the whole town floats. Everyone except the girl in the 40-pound boots. What would you do with ten minutes of no gravity? An original animated story made with AI. Not affiliated with Roblox.
+
+Upload details for ocean
+- Title: In this town, we flatten the ocean every night… and wrinkle nine just giggled 😳 #shorts #roblox
+- Description: Grandpa takes the big waves. The goat does the corners. Fig gets the one wrinkle that laughs. Did you spot what the islands really are before the end? An original animated story made with AI. Not affiliated with Roblox.
